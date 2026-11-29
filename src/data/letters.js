@@ -9790,5 +9790,39 @@ export const letters=[
   "iso": "2026-11-28",
   "month": "November 2026",
   "chamber": 6
+ },
+ {
+  "slug": "practice-on-purpose",
+  "title": "Practice on purpose",
+  "dek": "In the late 1970s a student at Carnegie Mellon named Steve Faloon sat down to a dull experiment.",
+  "day": 198,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In the late 1970s a student at Carnegie Mellon named Steve Faloon sat down to a dull experiment. Someone read him a string of digits, one a second, and he said them back. He managed seven, which is what nearly everyone manages. Then he came back the next day, and the next, an hour at a time, for the better part of two years. By the end he could hear eighty digits once and repeat them. He was a runner, and by the paper's account he had started hearing the numbers as race times, three-forty-nine-point-two for a mile, and stacking the times into groups, then groups of groups. His memory had not grown. His method had. The young Swedish researcher running the sessions, Anders Ericsson, spent the next forty years asking what that meant for the rest of us."
+   },
+   {
+    "k": "",
+    "t": "Ericsson was born in Sweden in 1947, took his doctorate at Stockholm in 1976, came to Pittsburgh to work with Herbert Simon, and from 1992 until he died in Tallahassee in June 2020, at seventy-two, taught at Florida State. The study that made his name came out in 1993. With two colleagues he had gone to a music academy in Berlin and asked its violin students to account for every hour of their lives. The students the professors rated best had, by their own diaries, put in something like ten thousand hours of practice alone by the age of twenty; the next group a couple of thousand fewer; the ones headed for teaching, fewer still. Fifteen years later a popular book turned that into a rule with a round number in it, and Ericsson spent the rest of his life saying, politely, that it was not a rule, that the number was not magic, and that the hours were never the point."
+   },
+   {
+    "k": "",
+    "t": "The point was what the hours contained. The best violinists did not play more; they practiced differently. They worked on the passage they could not play, not the one they could. A teacher set the task and told them at once when it was wrong. They went at it in the morning, three or four hours at the most, with full attention, and then they slept, because that kind of work cannot be done tired. He called it deliberate practice, and his plain definition is worth keeping: it is designed to improve one specific thing, it sits just past what you can do now, it comes with feedback you can act on, and it is not fun. Doing a thing for ten years does not make you expert at it. It makes you very practiced at doing it the way you did it the first year. The research on physicians he liked to cite found that years on the job, on their own, did not make them better at it."
+   },
+   {
+    "k": "",
+    "t": "A fair word. A 2014 review that pooled dozens of studies found that practice explained about a quarter of the difference between people in games and music, and far less in school and in professions; and a 2019 attempt to redo the Berlin study found the best violinists and the next-best had practiced about the same. Ericsson disputed how both had counted, and the argument did not end with him. What survived it is the part anyone can use: how you practice matters more than how long, and the useful rep is the uncomfortable one."
+   },
+   {
+    "k": "",
+    "t": "Here it is in our words. Rhythm beats intensity, and this chamber has asked you for the small thing, repeated; this key adds one word to it. Repeated on purpose. The sixty-day habit stays tiny, but each day you ask it one question: which part was worst? I spent a decade in restaurants in every role, and the cook who got fast was never the one who had cut the most onions. It was the one who cut them on the slow afternoons with the chef watching, who was told which hand was wrong, and who did the wrong hand again, slowly, until it wasn't. Yesterday's letter said to raise the habit a notch when it gets easy. Today's says where to raise it: at the part you're worst at, with someone or something telling you the truth about it."
+   }
+  ],
+  "n": 297,
+  "date": "November 29, 2026",
+  "iso": "2026-11-29",
+  "month": "November 2026",
+  "chamber": 7
  }
 ];
