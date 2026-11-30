@@ -9824,5 +9824,69 @@ export const letters=[
   "iso": "2026-11-29",
   "month": "November 2026",
   "chamber": 7
+ },
+ {
+  "slug": "say-not-yet",
+  "title": "Say not yet",
+  "dek": "Carol Dweck tells a story about the sixth grade.",
+  "day": 199,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Carol Dweck tells a story about the sixth grade. Her teacher, by Dweck's own account, seated the class in order of IQ score, highest in front, and handed out the small honors, clapping the erasers, carrying the flag, by the same list. Dweck had the first seat. She says it did not make her bold; it made her afraid of any question that might move her back a row. Forty years later she had a name for what that room had taught her, and two words for what it should have."
+   },
+   {
+    "k": "",
+    "t": "Dweck was born in New York in 1946, took her doctorate at Yale in 1972, and taught at Illinois, Harvard and Columbia before Stanford, where she has been since 2004. Her first studies, in the 1970s, watched children fail at puzzles. Some fell apart after a few wrong answers. Others, given the same puzzles and no smarter by the tests, said things like \"I love a challenge\" and kept going. The difference was a belief. The ones who crumbled thought ability was a fixed amount you had or didn't, so a wrong answer was a verdict on it. The ones who kept going thought ability was something you grew, so a wrong answer was information. She called the two views fixed and growth, and in 2006 put them in a book called Mindset."
+   },
+   {
+    "k": "",
+    "t": "The study people quote most ran in 1998, with Claudia Mueller. Fifth graders solved easy problems and were praised, half for being smart and half for working hard. Then came hard problems, and everyone struggled. The children praised for being smart now wanted the easy problems back, enjoyed the task less, and when asked to write their scores down for a stranger, a large share of them, close to four in ten by the paper's count, wrote a higher one than they got. The children praised for effort asked for the harder problems. One sentence of praise had taught one group that struggle meant they were not smart after all."
+   },
+   {
+    "k": "",
+    "t": "A fair word, because this key has had a hard decade. A 2018 review that pooled hundreds of studies found that mindset predicted grades only weakly and that teaching it moved them very little; a 2019 national study of more than twelve thousand ninth graders found a one-hour online lesson lifted the grades of the lower-achieving students by about a tenth of a grade point, real and small; and a 2023 review found less than that. Dweck has said much of this in her own words: praising effort that leads nowhere is not the idea, and calling yourself a growth person while avoiding anything hard is what she now calls a false growth mindset. What survived is the practice, and it fits this chamber exactly."
+   },
+   {
+    "k": "",
+    "t": "Here it is in our words. The sixty-day habit will fail some days, and that is not a verdict, it is a data point. Dweck tells of a high school in Chicago where a failed course is graded not F but \"Not yet,\" and that is the whole key: two words that keep the road open. I spent a decade in restaurants in every role, and \"I'm not a baker\" or \"I can't work the register\" was said to me more times than I can count, always by someone who had tried once. The ones who became bakers had said \"not yet\" instead, usually without knowing it."
+   }
+  ],
+  "n": 298,
+  "date": "November 30, 2026",
+  "iso": "2026-11-30",
+  "month": "November 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "eat-before-dark",
+  "title": "Eat before dark",
+  "dek": "Around five million people, most of them in western India, keep the strictest table of any living faith.",
+  "day": 199,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Around five million people, most of them in western India, keep the strictest table of any living faith. They are Jains, and the rule under every other rule is one word, ahimsa, not harming. They eat no meat, fish or eggs, which is the ordinary part. They also eat no onions, no garlic, no potatoes, carrots or radishes, nothing that grows beneath the ground, because pulling a root kills the whole plant and the small lives in the soil around it, and because the tradition counts a root as a crowd of souls rather than one. They filter their water. Most take no honey, since it is the bees', and many no alcohol, since fermentation is a life being ended. And they do not eat after dark. The old reason is that insects come to food at night and a lamp does not show them; the rule has been kept for some twenty-five centuries, and in a Jain household the kitchen is cold by sunset."
+   },
+   {
+    "k": "",
+    "t": "The faith's last great teacher, Mahavira, lived in what is now Bihar in the sixth or fifth century before Christ, within a generation or so of the Buddha, and by tradition was a prince who walked away at thirty. He fasted, he went without clothes, and he taught that every living thing, down to the ones in a drop of water, wants to live. The monks and nuns who follow him still sweep the path ahead of their feet, and some keep a cloth over the mouth so as not to breathe a life in. The lay Jain does less, but once a year does more. Paryushana, in late summer, is eight days for one branch and ten for the other, and it is a season of fasting: one meal a day, or one bland meal with no oil or spice, or nothing at all for a day, three days, eight. It ends on a day called Samvatsari when every Jain says to everyone they know, and means it, \"Micchami Dukkadam\": if I have hurt you, forgive me. Gandhi, whose closest spiritual adviser was a Jain jeweler from Gujarat, took part of his nonviolence from that table."
+   },
+   {
+    "k": "",
+    "t": "A fair word. There are almost no studies of Jain health, and the few surveys there are, mostly from Indian cities, do not show Jains outliving their neighbors; some find more diabetes and more weight, which the ghee and the festival sweets would explain. Jains are, by India's census, its most literate community and among its most prosperous, and prosperity in India has not been kind to anyone's waistline. What stands up is the sunset. A small trial from 2018, eight men with early signs of diabetes, found that eating only in the first part of the day improved how their bodies handled sugar even with no weight lost; it was eight men, and the larger trials since are mixed, but no one has found that a kitchen closed at dusk hurt anyone. Vault Human coaches and doesn't treat; if you take medication or have diabetes, the Paryushana fasts are a conversation with your physician first, and if eating has ever been a battle for you, keep the sunset and skip the fast."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and \"no onion, no garlic\" on a ticket was the one request that stopped the whole line, because it isn't something you leave out of a dish, it is something you build the dish without. It is a Circle key because a Jain never eats alone in the sense that matters: every plate is a decision about who else gets to live. The next body letter, two days from now, is the Buddhist monk's bowl, empty after noon."
+   }
+  ],
+  "n": 299,
+  "date": "November 30, 2026",
+  "iso": "2026-11-30",
+  "month": "November 2026",
+  "chamber": 6
  }
 ];
