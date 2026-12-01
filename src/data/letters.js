@@ -9888,5 +9888,39 @@ export const letters=[
   "iso": "2026-11-30",
   "month": "November 2026",
   "chamber": 6
+ },
+ {
+  "slug": "make-it-yours",
+  "title": "Make it yours",
+  "dek": "In 1969 a graduate student at Carnegie Mellon named Edward Deci sat college students down with a wooden puzzle called Soma, seven odd blocks that fit into a cube more…",
+  "day": 200,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In 1969 a graduate student at Carnegie Mellon named Edward Deci sat college students down with a wooden puzzle called Soma, seven odd blocks that fit into a cube more ways than anyone bothers to count. People like it; that was the point. In each of three sessions the experimenter stepped out for a few minutes, leaving the student alone with the puzzle, some magazines, and a window Deci could watch through. In the second session he paid half of them a dollar a puzzle. In the third the money was gone, and the paid students, who had worked hardest with the dollar on the table, now spent less of the free minutes on the puzzle than the ones who had never been paid at all. The puzzle had been theirs. The money had made it his."
+   },
+   {
+    "k": "",
+    "t": "Deci took his doctorate in 1970 and went to the University of Rochester, where he has stayed; a Stanford study a few years later found the same thing in a nursery school, with felt-tip pens and a promised certificate. At Rochester a clinical psychologist named Richard Ryan became his partner for the rest of their careers, and in 1985 they put the work in a book, Intrinsic Motivation and Self-Determination in Human Behavior. The idea at its center fits in a pocket. People keep doing what feeds three needs: that the thing is theirs, chosen, not assigned; that they can feel themselves getting better at it; and that someone they matter to knows. Autonomy, competence, relatedness, in their words. Take one away and the doing goes thin and needs a reward or a threat to prop it up, and when the prop goes, so does the doing."
+   },
+   {
+    "k": "",
+    "t": "They drew a line, too. At one end, \"because I was told to.\" Then \"because I'd feel bad if I didn't.\" Then \"because I see what it's for.\" Then \"because this is who I am.\" A habit moves along that line, and the further it moves the less it needs a reminder. The sixty-day habit this chamber asks of you will hold if it is moving that way, and not if it is parked at the first stop."
+   },
+   {
+    "k": "",
+    "t": "A fair word. In 1999 Deci and Ryan pooled more than a hundred experiments by their count and found that paying people for an interesting task reliably cut the time they chose to spend on it afterward, while a few words of sincere praise raised it; two other researchers argued the effect was modest and mostly in the lab, and the argument ran for years. Where the task was dull to begin with, money did no harm, because there was nothing to take. The theory is large and some of it is hard to test. What stands up is the practice: in trials at Rochester, smokers whose doctors asked what they wanted instead of telling them what they must do quit a little more often and stayed quit a little longer, by the trials' count. A little, said plainly, and in the right direction."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and the station a cook was handed never looked like the station a cook was given leave to set up his own way. The second one was clean at midnight with nobody asking. So here is the key for this chamber: if you have been paying yourself through the sixty days with a treat or a chart, the treat is doing the work, and it will stop when the treat does. The habit has to be yours."
+   }
+  ],
+  "n": 300,
+  "date": "December 1, 2026",
+  "iso": "2026-12-01",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
