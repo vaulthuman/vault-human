@@ -9922,5 +9922,69 @@ export const letters=[
   "iso": "2026-12-01",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "stay-with-it",
+  "title": "Stay with it",
+  "dek": "\"You know, you're no genius.\"",
+  "day": 201,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"You know, you're no genius.\" Angela Duckworth opens her book with that line, because her father said it to her at the dinner table in Cherry Hill, New Jersey, when she was a girl, and said it more than once. He was a chemist who had come from China, and by her account he meant it as a fact rather than a wound. She went to Harvard, then to Oxford, then to a consulting firm, and then, in her late twenties, left it to teach seventh-grade math in a New York public school. What she noticed there is the whole key: the students who did best were not always the ones who caught on fastest. Some of her quickest kids coasted and slid; some of her slowest stayed at the board until the problem gave way. She went back to school herself, took a doctorate in psychology at the University of Pennsylvania in 2006, and in 2013 the MacArthur Foundation gave her the award the newspapers call the genius grant. She has told the dinner-table story many times since, and never unkindly."
+   },
+   {
+    "k": "",
+    "t": "The idea she built is in the title of her 2016 book, Grit: passion and perseverance for long-term goals. Not intensity. Not talent. The willingness to want the same thing for years and to keep working at it through the long middle where it has stopped being fun. Her first test of it was at West Point in 2004, where a twelve-question survey she wrote, with lines like \"I finish whatever I begin,\" predicted which new cadets would make it through the brutal first summer better than the academy's own whole-candidate score did, by the paper's count. At the National Spelling Bee the grittier children went further, mostly because they put in more of the lonely, unglamorous studying that Day 198 called practice on purpose. Her arithmetic is simple. Talent times effort makes skill; skill times effort makes achievement. Effort counts twice."
+   },
+   {
+    "k": "",
+    "t": "A fair word. In 2017 three researchers pooled eighty-eight studies of grit and found that it predicted performance only a little, that most of it was the old trait of conscientiousness wearing a new name, and that the perseverance half did nearly all the work while the passion half added almost nothing. Duckworth has largely agreed, and has said she wishes the word had not been turned into a school program before the evidence was in. At West Point the edge was real and small. What stands up is the plainest part: the people who finish are the people who keep going, and keeping going is a thing you can decide each morning."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and the cooks who were still there in year three were almost never the most gifted ones on day one. They were the ones who came back. That is why this is a Rhythm key. The sixty-day habit you chose a week ago does not need you to be brilliant at it. It needs you to still be doing it, smaller than you'd like, on the days it feels like nothing."
+   }
+  ],
+  "n": 301,
+  "date": "December 2, 2026",
+  "iso": "2026-12-02",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "eat-before-noon",
+  "title": "Eat before noon",
+  "dek": "By the tradition's own account, the Buddha found this rule by nearly dying of its opposite.",
+  "day": 201,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "By the tradition's own account, the Buddha found this rule by nearly dying of its opposite. Siddhattha Gotama, a chief's son from the foothills of what is now Nepal, left home in his twenties and spent some six years in the forests of northern India starving himself the way the holy men of his day did, until, the story goes, he could feel his spine through his belly. A village girl named Sujata brought him a bowl of rice cooked in milk. He ate it, his five companions left him in disgust, and he sat down under a tree and found what he had been looking for. What he taught afterward he called the middle way, neither the feast nor the famine, and the monks who followed him have eaten by one rule for some twenty-five centuries: once or twice in the morning, and nothing solid after the sun stands at noon."
+   },
+   {
+    "k": "",
+    "t": "In Thailand, Sri Lanka, Myanmar, Cambodia and Laos it still works like this. A monk walks out at first light with a bowl, says nothing, and accepts what the householders along the road put in it. He may not ask, choose, or keep any for later. He eats before midday, and from then until the next dawn takes only water, tea, and a short list of allowed things the old texts name, honey, sugar, ghee, strained fruit juice, as medicine rather than meal. The bowl is one of the handful of things a monk owns. He is not, in those countries, a vegetarian; he eats what is given, meat included, so long as the animal was not killed for him. Farther north, in China, Korea and Vietnam, and in Japan's temple kitchens, the monasteries went the other way: no meat, no onion, no garlic, and some of the finest cooking on earth came out of that vow, served in silence from nested bowls."
+   },
+   {
+    "k": "",
+    "t": "The fifth precept belongs to the rest of us. A lay Buddhist takes five vows, and the last is to avoid the drinks and drugs that make a person heedless. Not because wine is wicked, but because a clouded mind cannot keep the other four."
+   },
+   {
+    "k": "",
+    "t": "A fair word. The noon rule does not protect a monk from what is put in his bowl, and researchers in Thailand have found the monks there now heavier and more diabetic than the people who feed them, because the gift is sweet and fried and a monk may not refuse it. No study of monks shows the empty afternoon lengthening a life. What there is, is the small trial from two days ago, eight men whose blood sugar behaved better when their eating ended early, and a 2022 trial in Alabama in which ninety adults who ate only between seven in the morning and three in the afternoon lost a few pounds more over fourteen weeks than those who ate all day, by the trial's count. Vault Human coaches and doesn't treat; if you take medication or have diabetes, an empty afternoon is a conversation with your physician first, and if eating has ever been a battle for you, keep the fifth precept and skip the fast."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and the one meal a cook can count on is the one before the doors open; the trade keeps the monk's hours without knowing it. It is a Circle key because a monk cannot eat what no one gives him. Every bowl is a village deciding to keep him alive. The next body letter, two days from now, is the Adventist table at Loma Linda."
+   }
+  ],
+  "n": 302,
+  "date": "December 2, 2026",
+  "iso": "2026-12-02",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
