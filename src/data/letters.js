@@ -9986,5 +9986,39 @@ export const letters=[
   "iso": "2026-12-02",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "name-the-number",
+  "title": "Name the number",
+  "dek": "Andy Grove got out of Hungary in the winter of 1956, twenty years old, on foot across the border into Austria a few weeks after Soviet tanks had put down the uprising…",
+  "day": 202,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Andy Grove got out of Hungary in the winter of 1956, twenty years old, on foot across the border into Austria a few weeks after Soviet tanks had put down the uprising in Budapest. He landed in New York the next year with little English, worked his way through City College in chemical engineering, took a doctorate at Berkeley, and in 1968 became the third person on the payroll of a new company called Intel. He ran it from 1987 to 1998, and by the time he died in 2016 at seventy-nine, the chips his company made were in most of the personal computers on earth. He was demanding by most accounts, and he titled one of his own books Only the Paranoid Survive. But he had one habit he taught to everyone who worked for him, and it is the key."
+   },
+   {
+    "k": "",
+    "t": "Grove had read Peter Drucker, who in the 1950s argued that a manager should set objectives rather than hand out orders. Grove kept the idea and fixed what he thought was wrong with it: an objective with no way to measure it is a wish. So at Intel every person, from the boss down, answered two questions each quarter. Where do I want to go? That was the objective, and there could be only a few. How will I know if I am getting there? Those were the key results, three or four of them, each a number, each with a date. Objectives and key results, and he put the system in his 1983 book High Output Management. By John Doerr's telling, the campaign Intel ran in 1980 to take the microprocessor market back from Motorola had one objective and a handful of key results, and the one that mattered was a count: two thousand customers choosing Intel's chip by the end of the year. They beat it."
+   },
+   {
+    "k": "",
+    "t": "Doerr was a new engineer at Intel in the mid-seventies when he sat in Grove's course and learned the method. He became an investor, and in the fall of 1999 he brought it to a company of about thirty people in a small office in Palo Alto, by his telling, whose two founders were in their twenties. Google kept the method, and Larry Page wrote the foreword when Doerr told the story in Measure What Matters in 2018. Doerr's one-line version: I will do this, as measured by that."
+   },
+   {
+    "k": "",
+    "t": "A fair word. There is no controlled trial of OKRs against any other way of running a company, and there could hardly be one; Intel and Google would be hard to repeat with any method. The honest claim is smaller. A goal with a number and a date on it gets looked at, and a goal without one gets admired. That part is as old as the ledger, and it holds at the kitchen table as well as the boardroom."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and I never saw \"be faster\" change a kitchen. I saw \"tickets out in twelve minutes\" change one, because at the end of the night everybody knew whether it had happened. That is why this is a Rhythm key. You have carried a sixty-day habit for a little over a week now, and Day 200 asked you for its reason. Today asks for its number. Not a big one. One you can count without a spreadsheet, and one you could miss."
+   }
+  ],
+  "n": 303,
+  "date": "December 3, 2026",
+  "iso": "2026-12-03",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
