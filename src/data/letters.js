@@ -10084,5 +10084,39 @@ export const letters=[
   "iso": "2026-12-04",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "cast-the-vote",
+  "title": "Cast the vote",
+  "dek": "\"Every action you take is a vote for the type of person you wish to become.\"",
+  "day": 204,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Every action you take is a vote for the type of person you wish to become.\" James Clear wrote that line in Atomic Habits in 2018, and the whole book stands on it. He grew up in Hamilton, Ohio, and the first story he tells is his own. On the last day of his sophomore year of high school a classmate's bat slipped loose mid-swing and struck him full in the face: broken nose, fractured skull, both eye sockets shattered, a helicopter to a hospital in Cincinnati and a medically induced coma, by his own account. The next season he was cut from the varsity team. Six years after the injury he was named Denison University's top male athlete and an Academic All-American, and nothing in between was dramatic. He went to bed early, kept his room in order, lifted a little more each week, and learned, he says, that a life is rebuilt by small habits and nothing else. He began writing about it on his own website in November 2012, two short pieces a week, and the book that grew from them has sold well over ten million copies by its publisher's count."
+   },
+   {
+    "k": "",
+    "t": "The teaching in our words. A habit has four parts: something cues it, you want it, you do it, it pays you. So a habit you want should be made obvious, attractive, easy and satisfying, and one you want gone should be made invisible, unattractive, hard and unsatisfying. One percent better a day is arithmetic to him, not a slogan: a gain nobody can see, compounded for a year, is a different person. Two rules carry the rest. A new habit should take under two minutes. And never miss twice; one missed day is an accident, two is the start of a new habit."
+   },
+   {
+    "k": "",
+    "t": "Then the line we opened with. Most people, Clear says, try to change from the outside in, starting with the result, when the change that lasts runs from the inside out, starting with who you are. You do not run to lose weight; you run because you are a runner, and the run is the proof. Each time you do the thing you cast a vote for that person. You do not need every vote. You need a majority, cast over time."
+   },
+   {
+    "k": "",
+    "t": "A fair word. The four laws have never been tested as a set in a trial; the book is a careful gathering of other people's findings, and Clear says so, crediting BJ Fogg (Day 195) for the move of hooking a new habit to one you already have. The one-percent line is a picture, not a measurement; nobody improves by a fixed fraction a day. The best number near the subject comes from a 2009 London study of ninety-six people: a new habit took, on average, about sixty-six days to feel automatic, and anywhere from eighteen to two hundred and fifty-four. That is why the coach's rule this month is sixty days, and why some of you will need more. Take more."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and I never met a cook who stayed good by wanting to. The ones who lasted set the station the same way before every service, so that at the worst hour the knife was where the hand went. Obvious and easy, every night. That is Rhythm. Day 203 gave your habit a page to live on. Today it gets a person to vote for."
+   }
+  ],
+  "n": 306,
+  "date": "December 5, 2026",
+  "iso": "2026-12-05",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
