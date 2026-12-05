@@ -10020,5 +10020,69 @@ export const letters=[
   "iso": "2026-12-03",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "empty-your-head",
+  "title": "Empty your head",
+  "dek": "\"Your mind is for having ideas, not holding them.\" David Allen has said that sentence so often it has become his signature, and his whole method is inside it.",
+  "day": 203,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Your mind is for having ideas, not holding them.\" David Allen has said that sentence so often it has become his signature, and his whole method is inside it. He was born in Shreveport, Louisiana, in 1945, and by his own count had worked some thirty-five jobs by the age of thirty-five, waiter and magician and karate teacher among them. In the early 1980s a Los Angeles management consultant named Dean Acheson, no relation to the statesman, had him write out every open thing on his mind until the pile was on the desk instead of in his head, and Allen has said that afternoon changed his life. Twenty years later he put the move in a book called Getting Things Done, 2001."
+   },
+   {
+    "k": "",
+    "t": "The method in our words: get everything that has your attention out of your head and into one place you trust. For each item, decide the single next physical action, not \"Mom's birthday\" but \"call the florist.\" If it takes under two minutes, do it now. Once a week, sit down and look at the whole list, the step he says most people skip and the one that makes the rest hold. The aim he borrowed from his karate years is a mind like water, which takes the shape of whatever lands in it and returns to still."
+   },
+   {
+    "k": "",
+    "t": "Ryder Carroll came at the same problem from the other side. He grew up in Vienna, diagnosed as a boy with learning disabilities, by his own account, that left him unable to hold a plan in his head for long. A digital product designer in New York, he built his own system in a plain paper notebook: a dot for a task, a circle for an event, a dash for a note, each in one short line as it came; an index at the front; and once a month a reckoning he called migration, in which every unfinished task is rewritten by hand onto the new month's page or crossed out for good. The rewriting is the point. If a thing is not worth the ten seconds it takes to copy over, it was never worth doing. He put the system online in 2013, and the Bullet Journal went around the world before his book of that name arrived in 2018."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Neither method has been tested in a trial; the idea under both has. In Berlin in the 1920s, the story goes, a young psychologist named Bluma Zeigarnik noticed that a café's waiters could recall every unpaid order and forgot it the moment the bill was settled. In 2011 two psychologists at Florida State, Roy Baumeister and E. J. Masicampo, found that people who wrote a specific plan for an unfinished task stopped being distracted by it, by their count almost as fully as if they had done it. A line on a page, with a next step, tells the mind it can let go."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and I never met a good cook who kept the night's prep in his head. It was on a strip of tape on the reach-in, crossed off line by line. That is why this is a Rhythm key. Day 201 put your sixty-day habit on a card and Day 202 gave it a number. Today it gets a home, because a check mark with no page to live on is a wish, and the days that are not written down are the days that quietly stop."
+   }
+  ],
+  "n": 304,
+  "date": "December 4, 2026",
+  "iso": "2026-12-04",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "pass-the-nuts",
+  "title": "Pass the nuts",
+  "dek": "Ellen Harmon was nine years old in Portland, Maine, when a stone thrown by a classmate struck her in the face, by her own account, and the weeks in bed that followed…",
+  "day": 203,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Ellen Harmon was nine years old in Portland, Maine, when a stone thrown by a classmate struck her in the face, by her own account, and the weeks in bed that followed were the end of her schooling. As a girl she waited with the Millerites for the world to end on October 22, 1844, and lived through the morning after, which the movement still calls the Great Disappointment. The church that gathered from what remained, the Seventh-day Adventists, organized in 1863, and that June, in a farmhouse in Otsego, Michigan, Ellen White, as she was by then, reported a vision about health. What she wrote from it over forty years became a whole way of living: no meat where it can be avoided, no alcohol, no tobacco, no tea or coffee, and, in the list she set down in 1905, pure air, sunlight, temperance, rest, exercise, proper diet, water, and trust in God. She died in 1915 at eighty-seven; her church now counts more than twenty million members worldwide."
+   },
+   {
+    "k": "",
+    "t": "The way of living built places. A health reform institute opened in Battle Creek, Michigan, in 1866; under John Harvey Kellogg it became a famous sanitarium, and the breakfast flake he made for its patients became, in his brother's hands, a cereal company. In 1905 White pressed the church to buy a failed resort in the hills east of Los Angeles called Loma Linda, and the school for medical missionaries that opened there is now a university and medical center. Since 1958 its researchers have followed California Adventists, and since 2002 some ninety-six thousand across the United States and Canada. In 2001 the study reported that Adventist men in California lived about seven years longer than their neighbors and women about four, and that those who were also vegetarian, ate nuts several times a week, exercised and had never smoked were close to ten years ahead, by the study's count. The nuts were the surprise: five handfuls a week went with about half the rate of fatal heart attack. In 2005 Dan Buettner named Loma Linda the only Blue Zone in the United States."
+   },
+   {
+    "k": "",
+    "t": "The diet comes with a day. From sundown Friday to sundown Saturday an Adventist family does no work and buys nothing, and after the Saturday service the congregation eats together, often a dish called haystacks: corn chips, beans, lettuce, tomato and cheese, piled high on a paper plate. It is a Circle key because nobody at Loma Linda eats alone on the seventh day."
+   },
+   {
+    "k": "",
+    "t": "A fair word. All of it is observation, not trial. Adventists also do not smoke or drink, they walk, they sit down with the same people every week, and about half of them are not vegetarian at all; which of those lengthens the life no study can separate. Inside the church, a 2013 count found vegetarian Adventists dying at a rate about twelve percent lower than the meat-eaters over six years, by the paper's count, a smaller gap than the one between the church and the world. Vault Human coaches and doesn't treat; if you go all the way to plant-only, vitamin B12 is a question for your physician or a dietitian, and if eating has ever been a battle for you, keep the table and skip the rules. I spent a decade in restaurants in every role, and the ticket that said \"no meat\" was never the hard one; the hard one was the party of twelve that wanted to eat at the same time. Loma Linda is a party of twelve every Saturday. The next body letter, two days from now, is the Rastafari ital kitchen."
+   }
+  ],
+  "n": 305,
+  "date": "December 4, 2026",
+  "iso": "2026-12-04",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
