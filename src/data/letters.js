@@ -10118,5 +10118,69 @@ export const letters=[
   "iso": "2026-12-05",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "decide-in-advance",
+  "title": "Decide in advance",
+  "dek": "\"If situation X arises, then I will perform response Y.\" That sentence, blanks and all, is the discovery of Peter Gollwitzer, a German psychologist who has taught at…",
+  "day": 205,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"If situation X arises, then I will perform response Y.\" That sentence, blanks and all, is the discovery of Peter Gollwitzer, a German psychologist who has taught at New York University since 1999, and it has been tested more often than almost anything else in his field. He was born in 1950 in a small town in Bavaria, took his doctorate at the University of Texas, and in 1993 gave the sentence a name, implementation intentions, to keep it apart from the goal itself. A goal says what you want: I will walk more. An implementation intention says when, where and how: if it is seven on Monday, then I put on my shoes and walk to the park. The first is a wish. The second is a decision already made, so that when the moment comes there is nothing left to decide."
+   },
+   {
+    "k": "",
+    "t": "The test he is known for was run over a Christmas break with Veronika Brandstätter. Students were asked to write a short report on how they had spent Christmas Eve and mail it within two days. Half were also asked to write down exactly when and where they would do the writing. Of those who had named a time and a place, about seven in ten mailed the report; of the others, about three in ten, by the study's count. Nobody was more motivated. They had only decided earlier. In 2006 Gollwitzer and Paschal Sheeran gathered ninety-four such studies, more than eight thousand people, and found the effect medium to large and steady across exercise, eating, studying, recycling and taking medicine on time."
+   },
+   {
+    "k": "",
+    "t": "Gabriele Oettingen, who is married to him and teaches beside him, found the other half. Through the 1990s she kept finding that the people who dreamed hardest about a good outcome did worst at reaching it: women in a weight-loss program who pictured themselves slim lost about twenty-four pounds less over a year than those who pictured the struggle, by the study's count; graduates who daydreamed about the job sent fewer applications and had fewer offers two years on. The dream feels so much like arriving, she concluded, that the body relaxes. Her answer is four steps she calls WOOP, set out in Rethinking Positive Thinking in 2014. Wish: the thing you want. Outcome: the best thing about getting it, pictured fully. Obstacle: the thing inside you that gets in the way, named honestly. Plan: an if-then for that obstacle. The dream, then the wall, then the sentence."
+   },
+   {
+    "k": "",
+    "t": "A fair word. The if-then sentence is one of the best-tested small moves in psychology, and it still does nothing for a goal you do not want; Gollwitzer says so himself. WOOP has fewer and smaller trials behind it, most of them from Oettingen's own group; the one that matters here was run with Angela Duckworth (Day 201) in 2011, in which students who did the four steps finished sixty percent more practice questions than students who only pictured success, by the paper's count. The claim is modest and it holds: a decision made in a calm hour is kept more often than one made in a hard one."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and the kitchens that held together at nine on a Saturday night were the ones that had decided things at four: what happens if the printer jams, who goes to the table when a plate comes back. Nobody is wise at nine. That is why this is a Rhythm key. Day 204 gave your habit a person to vote for. Today it gets its plan for the morning that goes wrong, because the sixty days are not lost on the good mornings; they are lost on the one with the headache and the early meeting, and that morning can be decided now."
+   }
+  ],
+  "n": 307,
+  "date": "December 6, 2026",
+  "iso": "2026-12-06",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "skip-the-salt",
+  "title": "Skip the salt",
+  "dek": "On November 2, 1930, Ras Tafari Makonnen was crowned Emperor of Ethiopia and took the name Haile Selassie I, and in the yards and hill villages of Jamaica a few…",
+  "day": 205,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "On November 2, 1930, Ras Tafari Makonnen was crowned Emperor of Ethiopia and took the name Haile Selassie I, and in the yards and hill villages of Jamaica a few preachers read the coronation as scripture fulfilled: a Black king on the throne of the one African kingdom that had turned back a European army, at Adwa in 1896. Leonard Howell, born in Clarendon in 1898, was preaching it by 1933, was prosecuted for sedition the next year, and in 1940 bought a hilltop estate in St. Catherine called Pinnacle, where his followers farmed and lived apart until the police broke the settlement up in the 1950s. The faith that grew from those years has no founder's book and no central church. It took its name from the Emperor's, its hair from the Nazirite vow in the Book of Numbers, and its kitchen from the Book of Leviticus and the land."
+   },
+   {
+    "k": "",
+    "t": "That kitchen is called ital. The word is vital with its first syllable replaced by I, the way the faith replaces many first syllables, because I is the self that stands in the presence of God, and I-and-I means we. Ital food is food as it came: from the ground, cooked fresh, nothing from a can or a packet, nothing preserved, no pork, no shellfish, and for most who keep it strictly, no meat at all and no salt. Salt is the mark of the thing. An ital pot is callaloo or pumpkin or red peas simmered in coconut milk with thyme, scallion, scotch bonnet and a fistful of fresh herbs, seasoned by the plants themselves, and most keep it without alcohol too. There is a word for the whole way of living, livity, and the pot is its daily proof."
+   },
+   {
+    "k": "",
+    "t": "It is a Circle key because ital is almost never eaten alone. The faith's great gatherings, the Nyabinghi, run for days around the drum, the chant and the pot, and the small form, a reasoning, is a circle of people talking late into the night with food in the middle. Nobody is served first. Nobody keeps a separate dish."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Nobody has run a trial on ital eaters. Jamaica's 2011 census counted some twenty-nine thousand Rastafari on the island, and estimates of the faith worldwide run from a few hundred thousand to more than a million, none of them firm. What ital describes, though, is a pattern the trials do know: whole plants, nothing processed, little or no added salt, which is the blood-pressure diet of Day 117 by another road. The strictest form, no salt and no animal food, can run short of iodine and vitamin B12 over the years; Vault Human coaches and doesn't treat, and that is a question for your physician or a dietitian. The herb the faith keeps as a sacrament is another letter, and not one Vault Human recommends. I spent a decade in restaurants in every role, and salt was the first thing a cook reached for and the last thing he learned to do without; a pot that tastes of something with none in it is the mark of a real cook. The next body letter, two days from now, is veganism, and the man who made up the word in 1944."
+   }
+  ],
+  "n": 308,
+  "date": "December 6, 2026",
+  "iso": "2026-12-06",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
