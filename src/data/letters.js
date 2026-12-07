@@ -10182,5 +10182,35 @@ export const letters=[
   "iso": "2026-12-06",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "find-the-cue",
+  "title": "Find the cue",
+  "dek": "In the early 1990s a retired man in San Diego named Eugene Pauly caught viral encephalitis, and when the fever broke the part of his brain that makes new memories was…",
+  "day": 206,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In the early 1990s a retired man in San Diego named Eugene Pauly caught viral encephalitis, and when the fever broke the part of his brain that makes new memories was gone. He could not tell you what he had eaten for breakfast or draw the floor plan of his own house. And yet, as the neuroscientist Larry Squire found when he studied him for years, Eugene could stand up from the couch and walk straight to the kitchen when he was hungry. He could go out the front door, walk around the block, and come home, though he could not have told you where home was. Something in him had learned the route without him. Charles Duhigg opened The Power of Habit with that story in 2012, and it is the whole argument in one man: a habit is a thing your brain does for you, so that you do not have to be there."
+   },
+   {
+    "k": "",
+    "t": "Duhigg was born in 1974 in Albuquerque, read history at Yale, took a business degree at Harvard, and was a newspaper reporter, first in Los Angeles and then at the New York Times, where he shared a Pulitzer Prize in 2013. He went looking for the science of habit, by his own telling, after years as a reporter in Baghdad, where an army major told him he had stopped riots in one city by getting the food carts out of the plaza so that the crowds, with nothing to eat, went home before dark. The book he wrote pulls together the work of people like Ann Graybiel at MIT, who watched rats run the same maze until their brains went quiet, and sets it out in three beats. A cue: the time, the place, the feeling, the person, or the thing you just did. A routine: the behavior itself. A reward: the thing the routine was for. Run the loop enough times and the cue starts to pull the reward toward it before anything has happened, which is craving, and craving is what makes a habit run on its own. His other idea is the keystone habit, the one that shifts the others: he tells the story of Paul O'Neill, who took over Alcoa in 1987 and talked only about worker safety, and found that a company that would not let a man get hurt had to fix almost everything else to do it."
+   },
+   {
+    "k": "",
+    "t": "What the book asks of you is smaller than it sounds. You do not fight a habit; you take it apart. Keep the cue, keep the reward, and change only the routine between them. Duhigg's own case was an afternoon cookie, by his own account: three-thirty, the cafeteria, eight pounds. When he watched it for a week he found the reward was not the cookie but the ten minutes talking at the counter, so at three-thirty he started walking to a colleague's desk instead. The loop stayed. The cookie left."
+   },
+   {
+    "k": "",
+    "t": "A fair word. The three beats are Duhigg's tidy version of other people's lab work, and the lab is messier: cues and rewards blur, and the keystone habit is a pattern a good reporter saw across stories, not a thing anyone has tested. The usable part is well backed. One diary study in 2002 found about four in ten of a person's daily actions were done in the same place at the same time without much thought, by its count, and the rat and the man who could not remember his kitchen say the same thing: the cue, not the willpower, is what fires. I spent a decade in restaurants in every role, and a kitchen is nothing but loops. The ticket prints, the hands move, the plate goes up. Nobody decides any of it after the first month. That is why this is a Rhythm key, and why Day 205's if-then was really about the cue: the morning that goes wrong is the morning the cue went missing."
+   }
+  ],
+  "n": 309,
+  "date": "December 7, 2026",
+  "iso": "2026-12-07",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
