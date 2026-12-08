@@ -10212,5 +10212,69 @@ export const letters=[
   "iso": "2026-12-07",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "close-the-door",
+  "title": "Close the door",
+  "dek": "\"A deep life is a good life.\"",
+  "day": 207,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"A deep life is a good life.\" That is close to the last line of a book a computer scientist wrote in 2016 about something he had noticed in his own work and in the lives of people whose work lasted. Cal Newport was born in 1982, took his degree at Dartmouth, finished a doctorate at MIT in 2009 on how computers in a network come to agree, and has taught computer science at Georgetown University since 2011. He has never had a social media account, by his own account, has written books since he was an undergraduate, and as a rule does not work past half past five. The book is Deep Work, and the thing it names is simple to say and hard to do: work on something that demands all of you, for a stretch of time, with nothing allowed to interrupt. Everything else he calls shallow work, the email, the meeting, the quick check, and he does not say it is worthless, only that it is easy to copy and cannot make you better at anything."
+   },
+   {
+    "k": "",
+    "t": "He opens on Carl Jung, who in the early 1920s built a stone tower at Bollingen on the shore of Lake Zurich, with no electricity and a private room where he wrote every morning and let nobody in, by Newport's telling. The argument is built from lives like that, people who closed a door: a novelist who took a hotel room to finish, a professor who piled his teaching into one term so the rest of the year was clear. But the piece of the book that belongs in this chamber is the quieter one. Newport says there are four ways to make room for deep work, and the one he recommends for most of us he calls rhythmic: the same block at the same hour every day, marked on a calendar so the chain of marks becomes the thing you protect. Not a retreat. A habit."
+   },
+   {
+    "k": "",
+    "t": "Why does it need protecting? Because of what happens when you look away. In 2009 Sophie Leroy, then at the University of Minnesota, found that when people switched from one task to another, part of their attention stayed behind on the first and their work on the second got worse; she called it attention residue. The quick check is never quick. And Newport, reading Anders Ericsson (Day 198), says the ceiling is low: about an hour a day for someone new to it, four at the very most for the trained, so the hour cannot be spent in pieces."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Newport is a computer scientist, not a psychologist, and nobody has run a trial of deep work as a program; the book is an argument assembled from biographies and a handful of lab findings, and he says as much. The lab findings hold. Leroy's residue has been repeated, and a Stanford study the same year found that the people who switched between screens the most were the worst at telling what mattered from what did not, by its count. The claim that survives is modest: concentration is a skill, it is trained by repetition, and it is lost to interruption."
+   },
+   {
+    "k": "",
+    "t": "I spent a decade in restaurants in every role, and the best cooks I knew worked a station the way Newport describes a morning: head down, hands moving, the phone in a locker, nothing allowed to reach them until the last ticket. I run an estate and elder law firm now, and a will gets drafted the same way, with the door shut. That is why this is a Rhythm key. Days 204 through 206 gave your sixty-day habit a person, a plan and a cue. Today it gets a door."
+   }
+  ],
+  "n": 310,
+  "date": "December 8, 2026",
+  "iso": "2026-12-08",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "spare-the-animal",
+  "title": "Spare the animal",
+  "dek": "In November 1944, in London, with the war still on and food rationed, a handful of people, six by the society's own count, met in a room on High Holborn and started a…",
+  "day": 207,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In November 1944, in London, with the war still on and food rationed, a handful of people, six by the society's own count, met in a room on High Holborn and started a society for which there was not yet a word. The man who had called the meeting was Donald Watson, a woodwork teacher then living in Leicester, born in Mexborough, Yorkshire, in 1910. He had stopped eating meat at fourteen, by his own account, after watching a pig killed on his uncle's farm, where he spent his holidays, and nearly twenty years later he had stopped the milk and eggs too, because the calf taken from the cow seemed to him the same thing by a slower road. He had asked the Vegetarian Society for a page in its magazine for people like him and had been turned down, so he typed and copied a newsletter of his own. In its first issue he asked readers to help name the thing, passed along a few of the suggestions, dairyban, vitan, benevore, and offered his own: vegan, the beginning and end of vegetarian, because veganism, he said, starts where vegetarianism starts and carries it through to its conclusion."
+   },
+   {
+    "k": "",
+    "t": "What the key asks is that one plain thing: no animal in the food, and for Watson no animal in the coat or the shoe either. The society's definition, as it stands today, calls it a way of living that seeks to exclude, as far as is possible and practicable, all forms of exploitation of and cruelty to animals, and the words that matter are possible and practicable. Watson kept it for more than sixty years. He never drank or smoked, by his own account, took no medicine, and died in Keswick in the Lake District in 2005, at ninety-five."
+   },
+   {
+    "k": "",
+    "t": "It is a Circle key because the thing began as a few people in a room and a newsletter passed hand to hand, and because of what eating this way does to a table: the vegan at dinner is either the exception or the reason the cook learned something, and the second is the Circle. A pot of lentils, bread, oil and greens needs no translation, and most of the world's oldest kitchens, the ones this run of letters has been walking through, already cook it."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Watson's reasons were the animals, not his health, and the health evidence came later and is mostly from watching people rather than assigning them: the Adventist cohort of Day 203 and the Oxford arm of a large European study, which in 2019 found vegetarians and vegans with about a fifth fewer cases of heart disease than meat eaters and somewhat more strokes, by its count. The large dietetic bodies say a vegan diet can be complete at every age if it is planned, and the planning is not optional. Vitamin B12 is made by bacteria, not plants, and nobody eating this way gets enough of it from food alone; iodine, iron, vitamin D and the long omega-3 fats take thought too. Vault Human coaches and doesn't treat; before you keep this past a few weeks, and before any child, pregnancy or nursing mother keeps it at all, the door is your physician or a registered dietitian. I spent a decade in restaurants in every role, and the vegan ticket went from a groan on the line to a dish the kitchen was proud of; that happened one guest at a time. The next body letter, two days from now, is langar, the free meal every Sikh temple serves to anyone who walks in."
+   }
+  ],
+  "n": 311,
+  "date": "December 8, 2026",
+  "iso": "2026-12-08",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
