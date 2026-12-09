@@ -10276,5 +10276,35 @@ export const letters=[
   "iso": "2026-12-08",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "set-the-timer",
+  "title": "Set the timer",
+  "dek": "In the late 1980s an Italian university student, behind on his work and sure he could not keep his mind on a page for long, made himself a small bet.",
+  "day": 208,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In the late 1980s an Italian university student, behind on his work and sure he could not keep his mind on a page for long, made himself a small bet. Could he study, really study, for ten minutes? He wanted a judge he could not argue with, by his own account, and he found one in the kitchen: a wind-up timer shaped like a tomato. Pomodoro is the Italian word for tomato. The student was Francesco Cirillo, and the thing he built from that bet, over years of trying it on himself and then on the people he worked with, he named for the timer. He wrote it up and gave it away online in the 2000s, published it as a book in 2018, and teaches it today from Berlin, by his own account of where he works."
+   },
+   {
+    "k": "",
+    "t": "The method is short enough to say in one breath. Choose one thing. Wind the timer to twenty-five minutes. Work on that one thing until it rings, and on nothing else. Make a mark on a sheet of paper. Take five minutes off, truly off: stand up, get water, look out a window. After four marks, take a longer break, twenty minutes or half an hour. That is all of it. The rules underneath are what make it hold. A pomodoro cannot be split; if it is broken, it does not count, and you start a fresh one. The interruption that comes from inside, the sudden thought that you should check something, gets a small mark of its own on the sheet and waits there until the ring. The interruption that comes from someone else gets what Cirillo calls inform, negotiate, call back: tell them you are in the middle of something, agree on a time, and keep it."
+   },
+   {
+    "k": "",
+    "t": "Why a tomato? Because the timer takes the decision away from you. Twenty-five minutes is a size you cannot argue with, and the ring is a referee who is never tired, never generous, never cruel. Anders Ericsson (Day 198) said about an hour a day of real practice is what someone new to it can manage; Cal Newport (Day 207) said the hour must not be spent in pieces. A pomodoro is the smallest whole piece. The chamber's rule is that rhythm beats intensity, and this is rhythm cut down to its first beat."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Cirillo was a student and then a software consultant, not a scientist, and the twenty-five minutes is a number he arrived at by trying things, by his own account, not a finding. Nobody has run a large trial of the method as such. One 2023 Dutch study of sixty university students compared breaks on the timer's schedule with breaks taken whenever the student felt like it: the ones who chose their own breaks worked in longer stretches and reported more tiredness and less concentration, and the two groups got about the same amount done, by its count. That is modest, and it is enough: the timer does not make you smarter; it keeps you from running yourself flat. I spent a decade in restaurants in every role, and a kitchen runs on timers. Nobody on the line decides when the fries are done; the timer does, and that is why they come up the same at nine o'clock as they did at six. Days 204 through 207 gave your sixty-day habit a person, a plan, a cue and a door. Today it gets a size."
+   }
+  ],
+  "n": 312,
+  "date": "December 9, 2026",
+  "iso": "2026-12-09",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
