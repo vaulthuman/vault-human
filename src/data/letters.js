@@ -10306,5 +10306,61 @@ export const letters=[
   "iso": "2026-12-09",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "keep-what-you-love",
+  "title": "Keep what you love",
+  "dek": "\"The question of what you want to own is actually the question of how you want to live your life.\"",
+  "day": 209,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"The question of what you want to own is actually the question of how you want to live your life.\" Marie Kondo wrote that, and she came to it young. Born in Tokyo in 1984, she was reading her mother's home magazines at five, by her own account, and by fifteen she was the girl who spent her free periods straightening the classroom shelves and came home to tidy her family's things whether they wanted it or not. She spent part of her teens and university years as an attendant at a Shinto shrine, and at nineteen, still a student, she began tidying other people's homes for a fee. The book that came out of it, published in Japan at the end of 2010 by most accounts and in English in 2014, sold in the millions, and in 2015 Time magazine put her on its list of the hundred most influential people in the world, for a book about drawers."
+   },
+   {
+    "k": "",
+    "t": "Her method has a fixed order and one question. Tidy by category, never by room: clothes first, then books, then papers, then the small miscellany of a house, and last the sentimental things, because by then your hands have learned what they are doing. Pile every item of the category in one place so you can see how much there is. Pick each one up and ask whether it gives you a lift when you hold it, the Japanese word is tokimeku, the flutter, and if it does not, thank it for what it did and let it go. What stays gets one home, and the folding is done so that each shirt stands up in the drawer where it can be seen. Kondo insists the whole thing be done once, as an event, not a little each day; do it properly, she says, and you will never slide back."
+   },
+   {
+    "k": "",
+    "t": "That last claim is where the key becomes ours. We are in the Rhythm chamber, and the marathon is not the lesson; what the marathon leaves behind is. A house where every object has one place is a house that tidies itself in ten minutes each evening, because nothing has to be decided, it only has to be returned. Kondo found this out the plain way. In 2023, after her third child, she told a reporter she had more or less given up, that her home was messy now, and that the way she was spending her time was the right way for this stage of her life. That is not a fall. That is the method grown up: the things get a place, the rhythm keeps the place, and the season decides how tidy is tidy enough."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Nobody has tested her method in a trial. What exists is smaller: a 2010 study of thirty families in Los Angeles found that the women who described their homes as cluttered carried a flatter stress-hormone curve across the day, by its count, modest and about those thirty. The usable truth is plainer than any study: a decision you make once is a decision you stop making. I spent a decade in restaurants in every role, and a station set the same way every night is why a cook's hand finds the salt without looking. At an estate and elder law firm you learn the other end of it, what a house of things becomes when its keeper is gone: a weekend of grown children holding each object, asking Kondo's question, with no one left to answer it. Better to answer it yourself. If the piles are past what you can face alone, the door is a certified KonMari consultant or a professional organizer through the national association, someone who will stand in the room with you. Days 204 through 208 gave your habit a person, a plan, a cue, a door and a size. Today it gets a place."
+   }
+  ],
+  "n": 313,
+  "date": "December 10, 2026",
+  "iso": "2026-12-10",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "sit-in-the-row",
+  "title": "Sit in the row",
+  "dek": "The story the Sikh tradition tells begins with twenty rupees.",
+  "day": 209,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "The story the Sikh tradition tells begins with twenty rupees. Nanak, a boy from the village of Talwandi in the Punjab, born in 1469, was given the money by his father and sent to the market to strike a profitable bargain. On the road he met a company of holy men who had not eaten in days, spent all of it feeding them, and came home to say he had made the truest bargain there was. Whether it happened just so, nobody can prove; what is certain is what he built from it. When Guru Nanak settled at Kartarpur on the river Ravi in the last years of his life and farmed, anyone who came was fed first, together, before anything else, and that kitchen has a descendant in every gurdwara in the world. It is called langar, and five hundred years on the rule has not changed: a free meal, cooked and served by volunteers, for anyone who walks in."
+   },
+   {
+    "k": "",
+    "t": "What the key asks is to go and sit in it. You cover your head, take off your shoes, wash your hands and sit on the floor in a long row, the pangat, beside whoever came in before you, a banker, a bricklayer, a man who has not eaten since yesterday, all at the same height, because that is the point. The food is vegetarian so that no one's faith keeps them from it: dal, flatbread, a vegetable, rice, often a sweet rice pudding, ladled onto a steel tray by people who are not paid. The third Guru, Amar Das, made the order of things plain, by the tradition's telling: first the row, then the congregation; you eat together before you pray together, and the story says an emperor had to sit on that floor like everyone else before the Guru would see him. At the Golden Temple in Amritsar the kitchen feeds, by the usual reckoning, somewhere between fifty and a hundred thousand people a day, every day, and Sikh volunteers have carried the same kitchen to floods, fires and lockdowns from the Punjab to London, as the news has shown often enough."
+   },
+   {
+    "k": "",
+    "t": "It is the most literal Circle key this run of letters will give you. Sikhs name three duties: work honestly, remember the Name, and share what you earn, and langar is the third one made into bread. Nobody changes alone, and nobody eats alone here. I spent a decade in restaurants in every role, and the best hour in any kitchen is family meal, the one plate the whole staff eats together before the doors open, dishwasher and chef off the same pan; langar is family meal for the whole town. There is nothing here that needs a clinician's door, it is lentils and wheat, though if there is an allergy in your house, ask what is in the pot; the people serving will tell you gladly. The next body letter, two days from now, is the Bahá'í fast of nineteen days, the last door in this chamber."
+   }
+  ],
+  "n": 314,
+  "date": "December 10, 2026",
+  "iso": "2026-12-10",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
