@@ -10362,5 +10362,35 @@ export const letters=[
   "iso": "2026-12-10",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "cut-one-thing",
+  "title": "Cut one thing",
+  "dek": "\"What we fear doing most is usually what we most need to do.\"",
+  "day": 210,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"What we fear doing most is usually what we most need to do.\" Tim Ferriss wrote that in 2007, in a book twenty-six publishers turned down before one said yes, by his own account. He was born in East Hampton, New York, in 1977, studied East Asian studies at Princeton, took a sales job at a data-storage start-up after graduating in 2000, and left it to start a small company that sold a sports supplement. By 2004 he was running that company on eighty-hour weeks, by his own telling, worn through and certain it would collapse the day he stopped. So he ran an experiment on himself. He cut every task that did not move the business, handed what was left to people and systems that could carry it without him, and got on a plane for a long trip abroad. The company kept running. The book he wrote about it, The 4-Hour Workweek, came out in April 2007, sat on the New York Times list for years, and has been printed in some forty languages, by his publisher's count."
+   },
+   {
+    "k": "",
+    "t": "The title overpromises, and he knows it. What the book asks is smaller and sharper. First, that most of what fills a week does not matter: the old eighty-twenty rule, a fifth of what you do produces four-fifths of what you get, so find the fifth. Second, Parkinson's law: work swells to fill the time you give it, so give it less. Third, that what you keep should be done in batches, the inbox twice a day and not forty times, the errands once a week and not every evening. And under all of it an exercise he calls fear-setting, three pages he borrowed from the Stoics and still writes himself every few months, by his own account. Write the worst that could happen if you did the thing. Write what you could do to prevent each piece of it. Write how you would repair it if it came anyway. Then write what it costs you to wait six months, a year, three years. He says those pages, not courage, got him onto the plane in 2004."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours. We are in the Rhythm chamber, sixty days of one tiny habit, and the enemy of a tiny habit is not laziness. It is a full week. A habit does not need you to be stronger; it needs a space on the calendar nothing else is allowed to take, and that space has to be cut from somewhere. Days 204 through 209 gave your habit a person, a plan, a cue, a door, a size and a place. Today it gets room."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Ferriss is a salesman and a storyteller, not a researcher; the book is one man's account of his own life, and nobody has tested it. Four hours is a title, not a measurement, and the easy online business he describes was easier to start in 2007 than it is now. The pages that last are the plain ones: cut, batch, and write the fear down. I spent a decade in restaurants in every role, and a cook who tries to do all twelve things on the ticket at once gets none of them out; the station runs because the prep was done at two o'clock, in a batch, before the first order came in. At an estate and elder law firm you sit with people writing down the worst case for the first time at eighty. It goes better at forty. If the fear on your page is money, the door is a fee-only financial planner, paid by you and not by what they sell you; if it is the job itself, the door is one plain conversation with the person who signs your timesheet."
+   }
+  ],
+  "n": 315,
+  "date": "December 11, 2026",
+  "iso": "2026-12-11",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
