@@ -53,7 +53,12 @@ var KEYS=[
  {title:"Stretch Before Bed",film:"/video/b002-stretch-before-bed.mp4",card:"Stretch before bed.",line:"Three slow stretches tonight, then one line of thanks for what your body did today."},
  {title:"See It Differently",film:"/video/m007-see-it-differently.mp4",card:"See it differently.",line:"Take one thing you complained about and write its other side in three sentences."},
  {title:"Honor Her Cycle",film:"/video/b004-honor-her-cycle.mp4",card:"Honor her cycle.",line:"Write one way you'll honor her rhythm this month, or your own."},
- {title:"Be Love Now",film:"/video/h004-be-love-now.mp4",card:"Be love now.",line:"Find the moment you were most yourself and write it in one line."}
+ {title:"Be Love Now",film:"/video/h004-be-love-now.mp4",card:"Be love now.",line:"Find the moment you were most yourself and write it in one line."},
+ {title:"Take The Walk",film:"/video/bv002-take-the-walk.mp4",card:"Take the walk.",line:"Look at your step count. Write the number and the date. No judgment, just where you are."},
+ {title:"Name Your Aim",film:"/video/mv008-name-your-aim.mp4",card:"Name your aim.",line:"Write the one thing you want most right now in a single sentence. Read it every morning."},
+ {title:"Choose The Kinder Voice",film:"/video/mv009-choose-the-kinder-voice.mp4",card:"Choose the kinder voice.",line:"Write down what you tell yourself when something goes wrong. Then write a version just as true, and kinder."},
+ {title:"Change The Setting",film:"/video/mv010-change-the-setting.mp4",card:"Change the setting.",line:"Finish this sentence in writing: I'm the kind of person who..."},
+ {title:"Start Knowing",film:"/video/bv010-start-knowing.mp4",card:"Start knowing.",line:"Find one number, like your blood pressure, and write it down with the date. Reading it is your doctor's job. Knowing it is yours."}
 ];
 var P=new URLSearchParams(location.search),SL=location.pathname.match(/\/key(\d+)\/([A-Za-z0-9]+)/i),id=P.get("i")||(SL?SL[2]:""),day=Math.max(1,parseInt(P.get("d")||(SL?SL[1]:(location.pathname.match(/\/key\/(\d+)/)||[0,"1"])[1]),10)),key=KEYS[day-1]||KEYS[0],tone=P.get("v");
 var TQ=[["How present are you, right this second?","miles away","right here"],["How steady do you feel right now?","shaky","grounded"],["How kind are you being to yourself this morning?","harsh","gentle"],["How settled is your heart this morning?","unsettled","at peace"],["How much light are you carrying into today?","dim","bright"],["How clear is your intention for today?","foggy","clear"],["How open are you to what today brings?","guarded","open"]];
