@@ -10392,5 +10392,61 @@ export const letters=[
   "iso": "2026-12-11",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "choose-the-one-yes",
+  "title": "Choose the one yes",
+  "dek": "\"If it isn't a clear yes, then it's a clear no.\" Greg McKeown built a book on that sentence.",
+  "day": 211,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"If it isn't a clear yes, then it's a clear no.\" Greg McKeown built a book on that sentence. He was born in London in 1977, by most accounts, crossed the Atlantic as a young man and took his business degree at Stanford, where he later helped teach a class on designing a life. The story he opens with is his own, told against himself. On a Friday afternoon, by his account, his wife gave birth to their daughter, and that same afternoon a colleague let him know a client meeting could not go on without him. So he went. He left the hospital, sat in the meeting, and watched the client look at him with something close to pity; nothing came of it. He had traded the first hours of his daughter's life for a meeting that did not matter, he writes, because he could not say the word no. Essentialism: The Disciplined Pursuit of Less came out in April 2014 and sat on the New York Times list, read by a great many people who recognized themselves on page one."
+   },
+   {
+    "k": "",
+    "t": "What the book asks is to stop treating every request as a yes you have not got round to. He borrows three words from the German designer Dieter Rams, less but better, and builds a method under them: explore what matters, eliminate what does not, then make what is left easy to do. The sharp tool is the ninety percent rule. When something asks for your time, score it from zero to a hundred; anything under ninety is a zero, because an almost-yes costs the same hours as a real one. The word priority, by his telling, came into English in the fourteen hundreds as a singular noun and stayed that way for five hundred years, until the last century decided we could have several. He asks you to name the trade-off out loud, which problem do I want, rather than pretend there isn't one."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the last one of this month. The coach's rule for the Rhythm chamber was one habit, tiny, held sixty days, and Days 204 through 210 gave that habit a person, a plan, a cue, a door, a size, a place and room. What kills it from here is not a no. It is the almost-yes: the second habit you add in week three because the first is going well, the committee, the favor, the thing you agreed to because the asking was awkward. A tiny habit survives on a calendar with a filter in front of it. For the next sixty days the filter is his."
+   },
+   {
+    "k": "",
+    "t": "A fair word. McKeown is a consultant and a speaker who teaches companies for a fee, not a researcher; nobody has put the ninety percent rule through a trial, and the book is written for people whose problem is too many meetings. A woman working two jobs does not get to score her shifts. What travels is the plainer idea: choose before the week chooses for you. I spent a decade in restaurants in every role, and the menus with ninety items were the kitchens where nothing was good; the places that lasted cut the menu to what they could do well every single night. At an estate and elder law firm you sit with people at the end naming the three or four things that mattered. I have never heard anyone name twelve. Tomorrow a new month opens, and its first key asks you to let something go; today is the practice for it."
+   }
+  ],
+  "n": 316,
+  "date": "December 12, 2026",
+  "iso": "2026-12-12",
+  "month": "December 2026",
+  "chamber": 7
+ },
+ {
+  "slug": "fast-before-the-feast",
+  "title": "Fast before the feast",
+  "dek": "The man the Bahá'ís follow was born Mírzá Ḥusayn-ʿAlí in Tehran in 1817, into a family of the Persian court, and gave all of it up.",
+  "day": 211,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "The man the Bahá'ís follow was born Mírzá Ḥusayn-ʿAlí in Tehran in 1817, into a family of the Persian court, and gave all of it up. In 1844 he joined the movement around a young merchant of Shiraz called the Báb, and when that movement was crushed he was arrested, in 1852, and the next year banished from Persia for good: to Baghdad, to Constantinople, to Adrianople, and at last to Acre on the coast of what is now Israel, where he died in 1892. Along the way he took the name Bahá'u'lláh, the Glory of God, and in Acre, around 1873, he wrote the book of laws his followers still live by. One of those laws is a fast: nineteen days, sunrise to sunset, no food and no drink, in the last month of the year, ending on the first day of spring, which is the Bahá'í new year, Naw-Rúz. His followers number a few million today, by most estimates, in nearly every country there is."
+   },
+   {
+    "k": "",
+    "t": "The Bahá'í year is nineteen months of nineteen days, with four or five days left over to make the sun's year come out right. Those spare days fall just before the fast and are kept for gifts, visiting and feeding people, so the fast begins out of a week of hospitality and ends in a feast. It is asked of everyone from fifteen to seventy, and the law itself excuses the sick, travelers, women who are pregnant or nursing, and anyone doing heavy work, before any doctor has to. You eat before the sun is up, usually with your household; you pray; you go to work; you eat again after it sets, often with others. Shoghi Effendi, who led the faith after 1921, called it \"essentially a period of meditation and prayer, of spiritual recuperation,\" and the community will tell you plainly it is not a diet. In 2027 the nineteen days run through roughly the first three weeks of March and end about the twentieth; the exact day is set by the spring equinox as seen from Tehran, and the community publishes it well ahead."
+   },
+   {
+    "k": "",
+    "t": "This is the last door in the run of food laws and fasts that began with kosher on Day 187, and it closes the circle neatly: the whole community goes without at the same hours and then sits down together on the first day of a new year. Every tradition in this run had the same shape under it. Nobody eats alone, and nobody fasts alone. Sunrise to sunset in March is about twelve hours, which makes this the gentlest of the long fasts and, at nineteen days, the shortest. I spent a decade in restaurants in every role, and a kitchen crew eats twice, at four-thirty before the doors open and near midnight after they close; the hours between are the work, and nobody minds, because everybody is doing it. Vault Human coaches, doesn't treat, and a day without food or water is a clinician's question before it is ours: the door is a physician if you have diabetes, take medication by the clock, are pregnant or nursing, or have been told to watch your kidneys. The faith's own law sends those people to the table, and so do we. The next body letter, two days from now, takes this same shape, a window for eating and a window without, and hands it to a laboratory."
+   }
+  ],
+  "n": 317,
+  "date": "December 12, 2026",
+  "iso": "2026-12-12",
+  "month": "December 2026",
+  "chamber": 6
  }
 ];
