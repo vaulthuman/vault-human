@@ -10448,5 +10448,39 @@ export const letters=[
   "iso": "2026-12-12",
   "month": "December 2026",
   "chamber": 6
+ },
+ {
+  "slug": "put-it-down",
+  "title": "Put it down",
+  "dek": "Today a new month opens. For four weeks the letters were about rhythm, one tiny habit held until it holds you.",
+  "day": 212,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Today a new month opens. For four weeks the letters were about rhythm, one tiny habit held until it holds you. The ninth month is called Letting Go, its gate is Forgiving, and it has one sentence: let go to move forward; release before reach. Thirty-six keys come through this door, and the coach's rule for all of them is the same: a release, named out loud, to someone. The first key is not a person's name. It is an idea that has been taught in monasteries, in therapy rooms and in rented hotel ballrooms, and none of them owns it."
+   },
+   {
+    "k": "",
+    "t": "Here is the idea in plain words. Two things happened to you. One is what happened: he said the sentence, she left, the letter came, the job went to someone else. The other is the story you told about it on the drive home and have been telling since, usually in the same words. The first took a minute. The second has taken years, and it is the one you are living in. Epictetus, who taught in Rome and then on the Greek coast nearly nineteen hundred years ago, put it in one line: we are disturbed not by things, but by the views we take of things. Nobody has improved on it. The event is over. The view is yours, and what is yours you can set down."
+   },
+   {
+    "k": "",
+    "t": "That is what taking responsibility for your own experience means, and it is worth saying what it does not mean. It does not mean what happened was your fault, or that you are to blame for being hurt, or that you must feel fine about it by Friday. It means you stop waiting for the other person to change before you are allowed to. A grudge is a loan you made and keep refusing to write off, and the interest comes out of your account, not theirs. Forgiving, in this house, is not saying it was all right. It is deciding you will not keep paying for it."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and the move is small. A story set down in private picks itself back up by lunch. A story set down out loud, in front of a witness, stays down longer, because now somebody heard you say it, and you would have to go back and take it from them. So the chamber's whole method fits in a sentence: name what you are releasing, say it to a person, write down who heard it. Thirty-six keys will give you thirty-six things to point it at, a grudge, a plan, a no, a version of yourself. Today it is one."
+   },
+   {
+    "k": "",
+    "t": "A fair word. I spent a decade in restaurants in every role, and a kitchen keeps a bad review alive long after the guest who wrote it has forgotten; I never saw it make the next plate better. At an estate and elder law firm you learn what the long grudge costs: siblings who stopped speaking over a dining table, still not speaking when the estate is settled. Not everything can be put down in a day, and if what you carry was done to you and still wakes you at night, Vault Human coaches, doesn't treat; the door is a therapist, and setting it down with one is the same move, done with help."
+   }
+  ],
+  "n": 318,
+  "date": "December 13, 2026",
+  "iso": "2026-12-13",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
