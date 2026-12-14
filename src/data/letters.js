@@ -10482,5 +10482,65 @@ export const letters=[
   "iso": "2026-12-13",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "stand-and-say-it",
+  "title": "Stand and say it",
+  "dek": "Dale Carnegie was a Missouri farm boy, born in 1888 near Maryville, who tried most of the ways a young man could fail before he was twenty-four.",
+  "day": 213,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Dale Carnegie was a Missouri farm boy, born in 1888 near Maryville, who tried most of the ways a young man could fail before he was twenty-four. He sold correspondence courses to ranchers, then bacon and lard for a meatpacker across South Dakota, by his own account the best in his territory, and quit it to go to New York and be an actor. One road tour cured him of that. He sold trucks for a while and hated it. In 1912 he walked into the YMCA on 125th Street and offered to teach a night class in public speaking. The Y would not pay him its usual two dollars a session for a class nobody had asked for, so he took a cut of the door instead, and the story he told for the rest of his life is that the cut was soon worth thirty dollars a night. That class has not stopped. It became the Dale Carnegie Course, it has run every year since, and the company that carries his name says millions of people have taken it, in most of the countries there are. Warren Buffett took it in 1951 and has said, more than once and by his own telling, that the certificate hangs in his office where his degrees do not."
+   },
+   {
+    "k": "",
+    "t": "Here is what the course actually is, and why it belongs in this month. It is not a lecture. Every session, every person in the room stands up and talks, for a couple of minutes, to people they met a few weeks ago, about something that happened to them. The story the company tells about its own beginning is that Carnegie ran out of material a few nights in and, stuck, asked his students to stand and speak about something that had made them angry, and found that the men who could not get through a prepared sentence could talk about that with no notes at all. Whether it happened exactly that way, the course was built on it: the thing you can hardly say is the thing you say best, once you are on your feet in front of people who are rooting for you. Carnegie also wrote, in 1948, a whole book about worry, and its chapter titles are the plainest version of this month's gate I know. Live in day-tight compartments, a phrase he borrowed from the physician William Osler. Cooperate with the inevitable. Don't try to saw sawdust. Sawdust is what has already been cut. You cannot saw it again."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours. Yesterday you wrote two sentences, what happened and the story you have been telling, and said to one person that you were putting it down. The course's gift is the next step, and it is a physical one. Standing changes what a sentence does. Said sitting, at a kitchen table, to a friend who already agrees with you, a release can sound like one more version of the complaint. Said on your feet, to a few people, in your own words and with your hands doing whatever they do, it becomes a thing you did rather than a thing you feel. The course calls that moment a breakthrough and sells it, fairly, for a tuition. We think the move itself is free, and that the room is any room with three people in it who will let you finish."
+   },
+   {
+    "k": "",
+    "t": "A fair word. The course has never been run as a trial, and it does not pretend otherwise; what it has is a hundred and fourteen years of rooms, which is evidence of a different kind. Some of what it teaches about handling people has dated, and Carnegie's rules can be worked as tricks by someone who wants to, which he said himself would fail. I spent a decade in restaurants in every role, and the cooks who could stand in the middle of the kitchen and say \"that was mine\" out loud, in front of the line, were the ones everyone wanted on their shift; the quiet ones never quite put it down. At an estate and elder law firm you watch the same thing in a conference room: the family that can say the hard sentence to each other's faces finishes in an afternoon. The course is still the door if you want a room with a teacher in it, one night a week for a few months, in most cities. You do not need it to start."
+   }
+  ],
+  "n": 319,
+  "date": "December 14, 2026",
+  "iso": "2026-12-14",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "close-the-kitchen",
+  "title": "Close the kitchen",
+  "dek": "Today the body letters open a new month too.",
+  "day": 213,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Today the body letters open a new month too. For four weeks, kosher to the Bahá'í nineteen days, the food laws and fasts of living faiths were about eating with other people. The seventh chamber for the body is called Rhythm, its gate is Repeating, and it has one sentence: rhythm beats intensity; the small thing repeated. Eighteen keys come through it, and the coach's rule for all of them is the same: do the session, the window, or the walk, and log the rhythm, not the intensity. The first key is the window."
+   },
+   {
+    "k": "",
+    "t": "Satchidananda Panda grew up in a farming village in eastern India, by his own account, and runs a laboratory at the Salk Institute in La Jolla, California, where he studies the clocks inside living things. In 2012 his lab published a study on mice. One group could eat a rich, fatty food whenever it liked. Another got the same food, and over the weeks about the same calories, but only inside eight hours a day. The mice that ate around the clock grew fat, with fatty livers and high blood sugar; the mice with the window did not, on the same food. Three years later his lab asked 156 adults to photograph everything they ate for three weeks and found that most of them were eating across fourteen hours or more, from the first coffee to the last thing in front of the television. Eight of the heavier ones then kept everything inside ten or eleven hours for sixteen weeks, lost about seven pounds, and said they slept better, by the study's own small count. The idea got a name, time-restricted eating, a book from Panda in 2018, and by now a phrase on half the coffee cups in the country: sixteen eight."
+   },
+   {
+    "k": "",
+    "t": "A fair word, because this is a laboratory's idea and the laboratory's own human numbers are small. Eight people were eight people, with no comparison group. When larger trials came the picture was mixed. A 2020 trial in San Francisco put 116 adults on either an eight-hour window or three ordinary meals for twelve weeks and found almost no difference in weight, by its count. A 2022 trial in China followed 139 adults for a year and found that a window added to eating less did no more than eating less alone. What has held up is quieter than the coffee cups: people who keep a window tend to eat a little less without trying, sleep a little better, and stop the late eating the mouse study was really about. The body has a clock, and it does its repair work in the dark. Give it the dark."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the chamber's first lesson. The window is not the point; the sameness is. Ten hours is plenty and twelve is fine. What the clock wants is the same hours, more or less, every day, and a kitchen that closes. I spent a decade in restaurants in every role, and a kitchen that closes at ten gets wiped down, restocked and ready for morning; a kitchen that never closes is a kitchen nobody cleans. Vault Human coaches, doesn't treat: the door is a physician if you have diabetes, take insulin or any medication timed to meals, are pregnant or nursing, or if eating by rules has ever gone badly for you. For everyone else the door is your own kitchen, with the lights off at a set hour."
+   }
+  ],
+  "n": 320,
+  "date": "December 14, 2026",
+  "iso": "2026-12-14",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
