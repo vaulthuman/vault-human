@@ -10572,5 +10572,61 @@ export const letters=[
   "iso": "2026-12-15",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "pass-the-map",
+  "title": "Pass the map",
+  "dek": "\"Rules are for fools.\"",
+  "day": 215,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Rules are for fools.\" Paul Petzoldt liked to say that, by most tellings, and he meant the opposite of how it sounds: that in the mountains a rule written in a warm room can kill you, and only judgment, grown by doing, keeps a party alive. He was born in Creston, Iowa, in 1908, lost his father as a small boy, and by his own account climbed the Grand Teton in 1924, at sixteen, in cowboy boots, with a friend and no idea what he was doing; they spent a night out on the mountain and came down alive. He spent the rest of his life making sure other people would not have to learn it that way. He guided in the Tetons from the early 1930s, stood higher than almost anyone on K2 in 1938 without oxygen, somewhere near 26,000 feet by most accounts, and taught mountain troops during the war. In 1963 he went to work for the new Colorado Outward Bound school as its chief instructor and came away with one conviction: the students were fine; the instructors were not ready. So in 1965, in Lander, Wyoming, he started a school to teach the teachers and called it the National Outdoor Leadership School. The first course walked into the Wind River Range that summer."
+   },
+   {
+    "k": "",
+    "t": "What NOLS does, and has done for sixty years, is simple to say. A small group goes out for weeks with a ration, a map and an instructor who talks less each day. Leadership rotates: today you carry the map and make the calls; tomorrow someone else does, and you follow. Petzoldt called the way people treat each other out there expedition behavior, and he held it above fitness, skill or courage. More than three hundred thousand people have gone through, by the school's own count, and the Leave No Trace ethic most of us learned at some trailhead was shaped in large part there."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and here is why it sits in a month called Letting Go. Yesterday you let go of a ceiling. Today let go of the map. The person who always leads never rests and never lets anyone else grow, and most of us are carrying a map we have not handed over in years: the route, the plan, the dinner, the way the thing gets done. Petzoldt knew the cost better than anyone. The school he built pushed him out in 1975, by most accounts over money and control, and he started another one two years later, nearly seventy. Even the man who taught the rotation found the map hard to pass. I spent a decade in restaurants in every role, and I watched the manager who could not hand off the expo station never take a night off, and never make another manager."
+   },
+   {
+    "k": "",
+    "t": "A fair word: a NOLS course costs real money and real weeks, and what the research shows is mostly what graduates say about themselves afterward, by the school's own studies. The practice underneath it costs nothing and takes a sentence."
+   }
+  ],
+  "n": 322,
+  "date": "December 16, 2026",
+  "iso": "2026-12-16",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "keep-two-light-days",
+  "title": "Keep two light days",
+  "dek": "Two days ago you closed the kitchen at night. Today the window stretches to a whole day, eaten small, twice a week, and the key has three names on it.",
+  "day": 215,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago you closed the kitchen at night. Today the window stretches to a whole day, eaten small, twice a week, and the key has three names on it. Mark Mattson is a neuroscientist who spent most of his career at the National Institute on Aging in Baltimore, feeding mice on alternate days since the 1990s and finding that their brains and hearts held up better for it, and who, by his own account, has skipped breakfast and eaten inside a few hours for decades. Krista Varady, at the University of Illinois Chicago, took it to people: in 2009 she put sixteen heavy adults on alternate-day fasting for eight weeks, every other day at about a quarter of their usual food, and they lost around twelve pounds, by the study's own small count. Michael Mosley, a British doctor who had become a television journalist, went to see both of them for a BBC program in 2012, tried a gentler version on himself, lost about twenty pounds and brought his blood sugar back into range, by his own telling, and wrote The Fast Diet with Mimi Spencer the next year. His version is the one the world knows: five days eat normally; two days, not back to back, eat about 500 or 600 calories. Five and two. Mosley died in 2024, walking in the heat on a Greek island, and a good deal of the world's fasting still runs on his two-number name for it."
+   },
+   {
+    "k": "",
+    "t": "A fair word, and a fairer one than the diet books give. Varady's own largest test, in 2017, followed a hundred adults for a year: a third on alternate-day fasting, a third simply eating a little less every day, a third left alone. The two eating groups lost the same, about six percent, and more of the fasters quit, by its count. A Norwegian trial of 112 adults the next year found the same for five and two against everyday restraint: the same weight gone at a year, about twenty pounds either way. So the honest sentence is this. Two light days work about as well as eating a little less all week, no better, and they suit some people far better, because you only have to be careful on Monday and Thursday instead of always. Whether the mouse brains apply to ours is still, after thirty years, a hope and not a finding."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the chamber's rule again: log the rhythm, not the intensity. A restaurant's week has a rhythm nobody chooses. Friday and Saturday are full and Monday is quiet, and the kitchen that runs Monday like Saturday burns out its people by spring. I spent a decade in restaurants in every role, and the places that lasted treated the quiet days as quiet on purpose. That is what two light days are: not a punishment for the weekend, but a quiet day in a week that has a shape. Vault Human coaches, doesn't treat: the door is a physician if you have diabetes, take insulin or any medication that lowers blood sugar, are pregnant, nursing or under eighteen, or if eating by rules has ever gone badly for you. For that last one the door is a physician first, this key is not yours, and that is fine; there are seventeen more in the month."
+   }
+  ],
+  "n": 323,
+  "date": "December 16, 2026",
+  "iso": "2026-12-16",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
