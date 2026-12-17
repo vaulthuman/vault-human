@@ -10628,5 +10628,35 @@ export const letters=[
   "iso": "2026-12-16",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "drop-the-script",
+  "title": "Drop the script",
+  "dek": "\"We learn best in moments of enjoyment.\" Ralph Smedley said that, and he built one of the most ordinary institutions in the world on it.",
+  "day": 216,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"We learn best in moments of enjoyment.\" Ralph Smedley said that, and he built one of the most ordinary institutions in the world on it. Smedley was born in Waverly, Illinois, in 1878, went to Illinois Wesleyan, and took a job as education director at the YMCA in Bloomington. There, in 1905, he noticed that the young men who came to the Y could not stand up and say three sentences at a meeting without their hands shaking, and he started a club where they practiced on each other: a short speech, a toast or two, and after each one a friend who stood and said what he had heard. He called it a toastmasters club, after the man who proposes the toasts at a banquet, and the name was so unserious that it stuck. Every time Smedley moved, the club faded behind him, by most accounts: Freeport, Rock Island, San Jose. Then, on October 22, 1924, in the basement of the YMCA in Santa Ana, California, he started one more, and that one lived. Clubs spread town to town, became Toastmasters International in 1932, opened to women in 1973, and today there are something like fourteen thousand of them in well over a hundred countries, by the organization's own count. Smedley died in Santa Ana in 1965, still going to meetings."
+   },
+   {
+    "k": "",
+    "t": "The evening has not changed much in a century. A few prepared speeches of five to seven minutes, each with an evaluator assigned in advance. Then Table Topics, where the host calls on you with no warning, hands you a question, and you have a minute or two, standing, with no notes. Someone counts your ums out loud at the end. Someone times you and holds up a red card. Then your evaluator stands and tells the room, kindly and specifically, what you did well and one thing to do differently next time, and you sit there and take it. There is no teacher in the room. Everyone there was shaking the year before."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours. Three days ago you stood and said it; today you stand and say the thing you did not prepare. This month is Letting Go, and the story Toastmasters goes after is a very specific one: that you need the script. That if you could just get the words right first, you would be fine. The whole design of the evening is to take the script away gently, two minutes at a time, in front of people who want you to do well. The second release is quieter and harder. When the evaluator stands, you do not explain. You do not say \"what I meant was.\" You let a peer tell you what landed, and you write it down. Most of us have never once let another person evaluate us out loud without reaching for a defense. That is the thing to put down today."
+   },
+   {
+    "k": "",
+    "t": "A fair word. A club is only as good as who shows up on Tuesday, and some are tired. The evaluators are peers, not coaches, and the research is thin: a handful of small studies, mostly of students, found that speaking fear eased with practice like this, by their own counts, which is about what you would guess. The practice underneath it costs nothing. I spent a decade in restaurants in every role, and the pre-shift meeting was a toastmasters club nobody called that: somebody stood and told the specials to the whole floor in a minute with no notes, the chef said what was wrong with it in front of everyone, and by the end of the year the shy ones could sell anything on the menu. If speaking in front of people brings on a dread that keeps you from your work, Vault Human coaches, doesn't treat; the door is a therapist, and a club after."
+   }
+  ],
+  "n": 324,
+  "date": "December 17, 2026",
+  "iso": "2026-12-17",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
