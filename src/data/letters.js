@@ -10658,5 +10658,61 @@ export const letters=[
   "iso": "2026-12-17",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "lose-the-label",
+  "title": "Lose the label",
+  "dek": "In 1956 a young man named Richard Price, twenty-five, out of Stanford and the Air Force, had a break one night in a bar in San Francisco's North Beach: hours of…",
+  "day": 217,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "In 1956 a young man named Richard Price, twenty-five, out of Stanford and the Air Force, had a break one night in a bar in San Francisco's North Beach: hours of visions and talk that ended in a psychiatric ward, and from there, at his family's wish, in a private hospital in Connecticut, where he was kept the better part of a year and given insulin comas and electroshock, by the account Esalen itself tells. He came out with a diagnosis, a file and a family that expected him to be careful for the rest of his life. He did not believe that what had happened to him was only an illness. He thought it was something that had been interrupted, and that a person going through such a thing deserved a quiet place and people who would sit with him, not a label. Six years later he built that place."
+   },
+   {
+    "k": "",
+    "t": "The land belonged to a friend's family. Michael Murphy, born in Salinas in 1930, had a grandfather, a doctor, who bought a stretch of Big Sur cliff with hot springs on it in 1910. Murphy had gone to Stanford for medicine and wandered instead, by his own account, into a lecture on the religions of India that turned him around; he spent sixteen months at an ashram in Pondicherry in the late 1950s. He and Price met in San Francisco in 1960, drove down the coast in 1961, where the caretaker that spring was a young writer named Hunter Thompson, named the place Esalen after the Esselen people who had lived on that coast, and opened it in the fall of 1962. The idea came from a phrase Aldous Huxley was using in his last years, human potentialities: most of us live on a small part of what we have. Over the next decade nearly everyone asking that question came through. Fritz Perls brought Gestalt and stayed five years. Abraham Maslow found the place looking for a motel, by the story Esalen tells. Ida Rolf came with her hands, Will Schutz with the encounter group, Alan Watts and Joseph Campbell with their talk. Murphy's rule for all of them, by his own telling: no one captures the flag."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and here is why it sits in the month called Letting Go. Price built Esalen to set down a label. Not to pretend the year had not happened, but to refuse the sentence stapled to it: this is what you are now. Most of us carry one. A diagnosis. A report card. A thing said at the table when you were nine. A review from a job you left. \"You're the difficult one.\" \"You're not a numbers person.\" It was true for an afternoon and you have worn it for twenty years. The rule Price was known for in his own groups was that no one is ever made to do anything. A label cannot be pulled off you. It can only be set down, by you, on purpose."
+   },
+   {
+    "k": "",
+    "t": "A fair word. Esalen was careless with people in its loud years; some encounter groups broke what they said they were opening, and the research on all of it is close to none. Price died in 1985 on a walk in the canyon above the baths, struck by a falling boulder, at fifty-five. The place is still there, a weekend at a time, and so are quieter rooms closer to home, and the practice underneath it costs nothing. If your label was a diagnosis, Vault Human coaches, doesn't treat: the door is the clinician who gave it, and a second clinician if the first will not talk about it."
+   }
+  ],
+  "n": 325,
+  "date": "December 18, 2026",
+  "iso": "2026-12-18",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "fast-with-a-doctor",
+  "title": "Fast with a doctor",
+  "dek": "Two days ago you kept two light days.",
+  "day": 217,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago you kept two light days. Today the body letter goes to the far end of the line, the fast of two or three weeks, and the first thing to say is that this one is a door and not a dare. Otto Buchinger was a German naval physician, born in Darmstadt in 1878, who came out of the First World War with his joints so inflamed after a bad throat infection in 1917 that he could barely use his hands, and was discharged, by his own account. In 1919 he put himself under a doctor in Freiburg and ate nothing for nineteen days, and he walked out of it moving again; he said for the rest of his life that the fast had given him back his hands. He opened a fasting clinic the next year, moved it to Bad Pyrmont in 1935, the year he published the book that named the method, Heilfasten, the healing fast, and his family has run one at Überlingen on Lake Constance since 1953. His fast was never water alone: about 250 calories a day of vegetable broth, a little juice, a spoon of honey, long walks, rest, and a doctor who looked at you every morning. He called it a diet for the soul as much as the body. Across the ocean, in 1984, a chiropractor named Alan Goldhamer opened TrueNorth in Sonoma County, California, and took the harder road: water only, for days to weeks, resting, with blood drawn and a physician on the floor."
+   },
+   {
+    "k": "",
+    "t": "A fair word, and this is where the door is. The numbers are real, and they belong to the people who own the buildings. Buchinger's clinic followed 1,422 of its own fasters in 2019, four to twenty-one days each, and most lost weight, dropped their blood pressure and said they felt better, with few bad turns, by its own count. Goldhamer published 174 patients with high blood pressure in 2001 who fasted on water for about ten days, and their pressure fell by an average of 37 over 13, by that study's count, which is more than most pills manage. Neither had a comparison group, so nobody knows how much would have come from three weeks of walking, rest and broth. And the day that hurts people in a long fast is not day ten. It is the first day back at the table, when a body fed suddenly can shift its salts in ways that have stopped hearts. That is the whole reason both men kept doctors in the room."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the chamber's rule. A three-week fast is intensity; it is not a rhythm. What is a rhythm is what the people who go to Überlingen actually do: once a year, the same fortnight, for twenty or thirty years. I spent a decade in restaurants in every role, and the thing Buchinger built his fast on is the thing every kitchen starts the morning with, a stock pot: bones or vegetables, water, time. Vault Human coaches, doesn't treat: for a fast of more than a day the door is a physician, and the fast itself happens only where someone is checking your blood, never alone at home off a video. If you have diabetes, take insulin or blood-pressure medicine, have a heart rhythm problem, kidney trouble or gout, are pregnant or nursing, or if eating by rules has ever gone badly for you, this key is a conversation and not a fast."
+   }
+  ],
+  "n": 326,
+  "date": "December 18, 2026",
+  "iso": "2026-12-18",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
