@@ -10714,5 +10714,39 @@ export const letters=[
   "iso": "2026-12-18",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "loosen-your-grip",
+  "title": "Loosen your grip",
+  "dek": "\"Every day, in every way, I am getting better and better.\"",
+  "day": 218,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Every day, in every way, I am getting better and better.\" José Silva had his students say that line as they came up out of a count, and he was honest about where it came from: a French pharmacist named Émile Coué, who had his patients repeat it in the 1920s. Silva's own part of the story is the count itself, and it begins in Laredo, Texas, in 1914."
+   },
+   {
+    "k": "",
+    "t": "He was born there that year, and his father died when he was small. He never sat in a classroom, by his own telling; he learned to read from his brother's and sister's homework, sold newspapers and shined shoes, and by his teens was fixing radios after a correspondence course taken, he said, in a local barber's name, because a boy with no schooling could not enroll. The Army drafted him in 1944 and put him in the Signal Corps, and the questions a psychiatrist asked at the induction desk started him reading about the mind, by his own account. Home again, with a repair shop and, in time, ten children, he began testing what he read on his own kids: could relaxation and suggestion raise their grades? He said it did. He spent the next twenty-some years working it into a course, taught the first public class in Amarillo in 1966, and by the 1977 book, written with Philip Miele, the course he called Mind Control, a name his family later softened to the Silva Method, had gone around the world. He died in Laredo in 1999, at eighty-four."
+   },
+   {
+    "k": "",
+    "t": "The course taught one thing we keep and some things we don't. The thing we keep: you sit, you close your eyes, you count yourself down, three, two, one, and you let the body go on purpose until the mind slows to the pace a German doctor, Hans Berger, first saw on his instruments in the 1920s and named the alpha rhythm, eight to twelve beats a second, the pace of a person at ease with eyes closed. There, Silva said, you picture the problem on a screen in your mind, then picture it solved, and you let the answer come instead of chasing it. An English schoolteacher named Alexander Everett, born in 1921, took that frame, mixed it with a lifetime of reading in the old mystical schools, and in 1968 opened Mind Dynamics in San Francisco. It folded in 1973, by most accounts under pressure from state regulators and the collapse of the cosmetics company that owned it, and its instructors scattered and started the big weekend trainings of the 1970s, which is why this key sits where it does in the catalog. Everett spent his later years teaching a quieter version he called Inward Bound."
+   },
+   {
+    "k": "",
+    "t": "What we don't keep: Silva's graduates were told that at that level they could name a stranger's illness from a name and an age. No test anyone would trust has shown it, and Vault Human doesn't ask you to believe it. What the plainer studies do show: a 1994 review of dozens of experiments found that rehearsing a task in the mind helps you do it, less than practice itself, more than nothing; and a loose body is a better place to think from than a clenched one. That is enough to build on."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Notice what the count is: a release. You let the shoulders down, the jaw, the hands, before you ask the question. The letting go comes first; the answer second. Everyone knows this and forgets it daily. Anyone who has worked a decade of restaurant shifts can tell you the fix for a broken schedule never arrives while you're staring at it; it arrives on the drive home, the moment you stop squeezing. Silva built a course around that moment so you could reach it on purpose. This month is called Letting Go, and most of what we've set down so far has been a story or a grudge. Today it's a grip. The problem you've been holding tightest is the one you'll solve by opening the hand. If the tightness is more than one problem, if it is every night and has been for months, Vault Human coaches, doesn't treat: the door is a physician, then a therapist."
+   }
+  ],
+  "n": 327,
+  "date": "December 19, 2026",
+  "iso": "2026-12-19",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
