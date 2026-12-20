@@ -10748,5 +10748,65 @@ export const letters=[
   "iso": "2026-12-19",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "hand-it-back",
+  "title": "Hand it back",
+  "dek": "Bob Hoffman was a tailor. He kept a shop in Oakland, California, had no degree in anything, and in 1967 began the work that still carries his name.",
+  "day": 219,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Bob Hoffman was a tailor. He kept a shop in Oakland, California, had no degree in anything, and in 1967 began the work that still carries his name. His own telling is stranger than most: he said the idea came to him whole, as a kind of visit from a psychiatrist friend who had died, Siegfried Fischer. Vault Human doesn't ask you to believe that. What matters is what he noticed next, with a psychiatrist named Ernest Pecci beside him in the early days, and with Claudio Naranjo, the Chilean psychiatrist who taught it through the 1970s and helped give it a shape."
+   },
+   {
+    "k": "",
+    "t": "Here is what Hoffman noticed. A child will do almost anything to be loved by the two people in the kitchen, and the surest way is to become like them. So we copy them: the temper, the silence, the worry about money, the way they spoke to themselves in the mirror. He called it negative love, the love we tried to earn by taking on what hurt them, and he said most of us are still running those patterns at forty, in our own kitchens, and calling them personality. The work he built, first as a thirteen-week course and since the 1980s as a residential week, has one spine: name the pattern, trace it to the parent, let the anger out of the body where a pillow can take it, and then look at your parents' childhoods until you see where they caught it too. Forgiveness, in his sense, was never a warm feeling. It was a finding of fact: they were children once, this was handed to them, they handed it to you, and you can set it down. He died in 1997."
+   },
+   {
+    "k": "",
+    "t": "Now the honest part. The best study is a 2006 one by Michael Levenson and colleagues at the University of California, Davis, which followed people through the week and for a year after and found depression and anxiety down and forgiveness up, by its own measures; the institute helped pay for it, and no group stayed home, so it tells you what people who choose the week report, not what the week does. That is thin. The practice underneath it does not need the week."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. In an estate and elder law firm the days are spent on what parents leave their children, on paper. The other inheritance never appears in a will, and it is the one this month is for. Find one thing you do that you never chose, trace it to the person you learned it from, see for one honest minute that they learned it too, and hand it back. Not to them. To the air. The month is called Letting Go, and this is the oldest thing most of us are carrying. If what came down the line was not a temper but a harm, Vault Human coaches, doesn't treat: the door is a therapist, and the week itself is a door only once that one is open."
+   }
+  ],
+  "n": 328,
+  "date": "December 20, 2026",
+  "iso": "2026-12-20",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "pretend-to-fast",
+  "title": "Pretend to fast",
+  "dek": "Two days ago the body letter sent you to a physician before any fast longer than a day.",
+  "day": 219,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter sent you to a physician before any fast longer than a day. Today's key was built for the people who will never go to a fasting clinic: five days of food, in small boxes, arranged so the body behaves as if it were eating nothing. The man behind it is Valter Longo, born in Genoa in 1967, who spent his boyhood summers in his parents' village in Calabria, among old people who ate little and lived long. He came to the United States at sixteen to study jazz guitar in Chicago, by his own telling, and turned instead to the biochemistry of aging. He did his doctorate at UCLA under Roy Walford, the physician who kept his own low-calorie diet inside the Biosphere 2 dome, and he has spent the years since at the University of Southern California, where he directs the Longevity Institute."
+   },
+   {
+    "k": "",
+    "t": "His question was plain. Mice and people seem to do better when they eat less, and almost nobody will eat less for life. So in 2015 his laboratory published a diet that fakes it: five days of vegetable soups, olives, nut bars, kale crackers and tea, about 1,100 calories the first day and about 725 on each of the next four, low in protein and sugar, then ordinary eating the rest of the month. The real test came in 2017: a hundred people in Los Angeles, half sent through three five-day rounds in three months, half left to eat as usual. The fasting group lost weight, mostly from the middle, and their blood pressure, fasting sugar and a growth factor tied to aging all moved the right way, most of all in the people who started worst, by that study's count."
+   },
+   {
+    "k": "",
+    "t": "A fair word. A hundred people for three months is a small trial, and about a quarter of them didn't finish. The meal kit is sold by a company Longo founded; he says he gives his share of it to a research foundation, and the trials were run with that company's help, which is worth knowing. Whether any of it adds years to a human life, nobody knows; mice are not people. What is left is still useful: a body given five low days, a few times a year, measurably rests."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the chamber's rule. The box is a convenience, not the medicine. I spent a decade in restaurants in every role, and a kitchen writes that menu every day without a box: a vegetable soup, a handful of olives, a few nuts, tea. What makes it a key is the calendar, not the kit. Vault Human coaches, doesn't treat: the door is a physician, and this key is a conversation and not a plan if you are pregnant or nursing, underweight, under eighteen or over seventy, have diabetes or take medicine for blood sugar or blood pressure, have a nut allergy, or if eating by rules has ever gone badly for you."
+   }
+  ],
+  "n": 329,
+  "date": "December 20, 2026",
+  "iso": "2026-12-20",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
