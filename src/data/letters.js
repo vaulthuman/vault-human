@@ -10808,5 +10808,35 @@ export const letters=[
   "iso": "2026-12-20",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "own-your-part",
+  "title": "Own your part",
+  "dek": "Two days ago the letter ended with a course that folded in 1973 and instructors who scattered.",
+  "day": 220,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the letter ended with a course that folded in 1973 and instructors who scattered. Here is where some of them went. John Hanley had taught for Mind Dynamics, and in 1974, in California, he and a few partners opened Lifespring. Thomas Willhite had taught for it too, by most accounts, and in 1973 he and his wife Jane started PSI Seminars on a ranch at Clearlake Oaks, north of San Francisco. In 1978, in Santa Monica, a former Utah schoolteacher who called himself John-Roger built Insight Seminars with a trainer named Russell Bishop. In New York, in the 2000s, a company called Momentum opened the same kind of room again. The shape was the same in every one: a rented ballroom, a hundred strangers, four or five long days, a trainer at the front, and the promise that you would walk out different."
+   },
+   {
+    "k": "",
+    "t": "Tell it honestly and the story has two halves. Lifespring claimed hundreds of thousands of graduates by the middle of the 1980s. It was also sued dozens of times in those years, some of the suits over deaths, a young woman with asthma in 1980 among them by the newspaper accounts of the time, and by the end of the 1990s it was gone. People who went describe days that ran past midnight, exercises built to break you open, and heavy pressure to sign up for the next level and bring your friends. Thomas Willhite died in 1983 when his plane went down; Jane Willhite kept PSI running, and it still does, as do Insight and Momentum. A psychiatrist at the University of California, San Francisco, Morton Lieberman, followed a few hundred Lifespring trainees in the 1980s and reported that a handful came out shaken, most came out fine, and the gains he could measure were modest. That is the honest size of it."
+   },
+   {
+    "k": "",
+    "t": "So why is it in the catalog at all? Because under the ballroom and the pressure there was one idea, and the idea was good. Every one of these trainings taught, in its own words, that you are the author of your experience: not of what happened, but of what you have made of it since. Insight put the weight on loving, PSI on purpose, Lifespring on responsibility, and said it so hard it hurt. Strip away the long days and the enrollment table and you are left with a question a person can ask at a kitchen table for free: of everything I say was done to me, which part was mine?"
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. This month is called Letting Go, and nine days in you have set down a story, a grudge, a grip and an inheritance. Today it is the last defense: the account in which you were only the one it happened to. Somewhere in it there is a part that was yours, a call you made, a silence you kept, a door you didn't walk through. Owning it is not blame. It is the opposite: the part that was yours is the only part you can do anything about, and once you name it the rest of the weight has nowhere to hang. Anyone who has spent a decade in restaurants knows the two kinds of staff after a bad night: the ones who tell you what the kitchen did, and the ones who tell you what they'd do differently tomorrow. Only one of them gets better. Vault Human coaches, doesn't treat: if the part that was yours sits on top of a harm someone did to you, the door is a therapist, and it comes first. If you ever want to sit in one of the rooms that still runs, a free introductory evening is the honest way in, with one rule: decide nothing in the room."
+   }
+  ],
+  "n": 330,
+  "date": "December 21, 2026",
+  "iso": "2026-12-21",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
