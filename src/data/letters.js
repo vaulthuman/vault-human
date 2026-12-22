@@ -10838,5 +10838,61 @@ export const letters=[
   "iso": "2026-12-21",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "be-where-you-are",
+  "title": "Be where you are",
+  "dek": "\"Be here now.\" Three words, and a man spent fifty years trying to live up to them.",
+  "day": 221,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Be here now.\" Three words, and a man spent fifty years trying to live up to them. He was born Richard Alpert in Boston in 1931, the son of a lawyer who helped found a university, and by his early thirties he had everything a careful boy is promised: a Harvard appointment in psychology, an apartment full of antiques, a Mercedes and a small airplane, by his own telling, and no idea why none of it reached him. At Harvard he and Timothy Leary ran experiments with psilocybin, and in 1963 the university dismissed him for giving the drug to an undergraduate. Say that part plainly: Vault Human does not seat him for those years, and this key has nothing to do with them. We seat him for what he did with the wreckage."
+   },
+   {
+    "k": "",
+    "t": "In 1967 he went to India, and in the foothills of the Himalayas a young American wanderer walked him up to an old man wrapped in a blanket. The old man, Neem Karoli Baba, told him things about his mother's death the year before that no one there could have known, by Alpert's own telling, and something in him gave way. He came home with a new name, Ram Dass, which means servant of God, and in 1971 a commune in the mountains of New Mexico printed his square brown book, Be Here Now. It has sold more than two million copies, by most counts. He spent the decades after it on service: in 1978 he helped start the Seva Foundation, which has paid for sight-restoring surgery for millions of poor people in India and Nepal, by its own count. In February 1997 a stroke took his speech and the right side of his body. He called it fierce grace, learned to talk again slowly, moved to Maui, and taught from a wheelchair until he died there, seven years ago today, at eighty-eight."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. This month is called Letting Go, and ten days in you have set down a story, a grudge, a grip, an inheritance and a defense. Every one of them lived in the past. Today you set down the past itself, and the future with it, for the length of one conversation. The man no Mercedes could reach was finally reached by an old man who simply sat with him and saw him. That is all \"here\" means: you, in this room, with this person, without the file you keep on them. Late in his life Ram Dass boiled the whole teaching down to four words he said out loud to himself: I am loving awareness. Not thinking about love. Being the one who notices, warmly, whoever is in front of him."
+   },
+   {
+    "k": "",
+    "t": "He is also credited with saying that if you think you're enlightened, you should go spend a week with your family. Most of you are about to. You will walk into a house where everyone knows who you were at fifteen and you know who they were at forty, and the whole week can go by talking to those people instead of the ones at the table. Anyone who has spent a decade in restaurants knows the difference between a server who is at your table and one who is already at the next one; you feel it before they say a word. Your family feels it too. Vault Human coaches, doesn't treat: if the reason you cannot stay in the room is a grief or a harm that lives there, the door is a therapist. If you want more of the man himself, the foundation that keeps his work gives his recorded talks away, and a plain sitting group in your town, in any tradition, teaches the same thing without a word about him."
+   }
+  ],
+  "n": 331,
+  "date": "December 22, 2026",
+  "iso": "2026-12-22",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "leave-a-tenth",
+  "title": "Leave a tenth",
+  "dek": "Two days ago the body letter promised a laboratory in 1935 and a two-year trial.",
+  "day": 221,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter promised a laboratory in 1935 and a two-year trial. The laboratory was at Cornell, and the man in it was Clive McCay, a nutritionist in his thirties who was curious about old age at a time when almost nobody studied it. He raised white rats on two kinds of table: one group ate all it wanted; the other got the same vitamins and protein but far fewer calories, kept lean from the time they were weaned. The paper he published that year with Mary Crowell and Leonard Maynard reported what nobody expected: the lean rats lived markedly longer, the oldest of them by hundreds of days, by his count. Ninety years of work has repeated it in yeast, worms, flies and mice, and, with an argument still running, in monkeys: two long monkey studies, one in Wisconsin and one at the National Institute on Aging, came to different answers about length of life and agreed only that the lean animals were healthier."
+   },
+   {
+    "k": "",
+    "t": "The two-year trial was in people. It is called CALERIE, it was paid for by the National Institutes of Health, and it ran at three centers, in Baton Rouge, Boston and St. Louis. It took 218 healthy adults between twenty-one and fifty, lean or only a little over, and asked two-thirds of them to eat a quarter less than they needed, for two years, with coaching, while the rest ate as usual. Nobody managed a quarter. The average, by the study's own count when it published in 2015, was about twelve percent less, which came to a few hundred calories a day. Even so, they lost about a tenth of their body weight and kept most of it off, and their blood pressure, cholesterol, insulin and the markers of inflammation all moved the right way; later papers found their metabolism had slowed a little and, by one measure, their biological aging with it. They also lost some bone and some muscle, and the study's own authors say plainly that whether any of this adds a single year to a human life is unknown. Two years is not a lifetime, and Roy Walford, the physician in the dome two days ago, who ate this way for decades, died at seventy-nine."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and it is the chamber's whole rule. A quarter less was intensity, and nobody held it. Twelve percent was rhythm, and two hundred people held it for two years and were measurably better for it. The Okinawan table said the same thing in four words back in the Sharing month: eat until eight parts full. I spent a decade in restaurants in every role, and I can tell you the portion on the plate was set by the owner's fear of looking cheap, not by anyone's body. A tenth of it back in the pot is invisible to the eye and plain to the scale. Vault Human coaches, doesn't treat: the door is a physician, and this key is not for you at all if you are under eighteen or over seventy, pregnant or nursing, underweight, if you have lost weight without trying, or if eating by rules has ever gone badly for you. For everyone else, it is the gentlest key in the vault."
+   }
+  ],
+  "n": 332,
+  "date": "December 22, 2026",
+  "iso": "2026-12-22",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
