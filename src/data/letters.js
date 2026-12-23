@@ -10894,5 +10894,31 @@ export const letters=[
   "iso": "2026-12-22",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "let-it-fall",
+  "title": "Let it fall",
+  "dek": "\"The way down is the way up.\" A Franciscan priest has been saying that for fifty years, in one form or another, and he did not get it from a book.",
+  "day": 222,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"The way down is the way up.\" A Franciscan priest has been saying that for fifty years, in one form or another, and he did not get it from a book. Richard Rohr was born in Topeka, Kansas, in 1943, joined the Franciscans as a teenager and was ordained in 1970. The next year, in Cincinnati, he helped start a community of young Catholics who met in a rented hall, and his recorded talks from those years went around the country on cassette tapes, hand to hand. In 1987 he moved to Albuquerque, New Mexico, and opened the Center for Action and Contemplation. He has said the most important word in that name is \"and\": prayer that never leaves the room is not prayer, and work that never stops to be still burns out the worker. He stepped back from running the center in 2022, in his late seventies, and the center still sends a short reflection of his, free, to anyone who asks, every morning of the year."
+   },
+   {
+    "k": "",
+    "t": "In 2011 he published the book most people know him by, Falling Upward, and its argument fits on a napkin. Life has two halves, and they have different jobs. The first half builds the container: a name, a trade, a family, a set of rules, a reputation worth defending. The second half is about what goes in it. The trouble is that nobody moves from one to the other because they planned to. You get there by falling: a loss, a failure, a diagnosis, a marriage or a career that stops working, the morning you notice that the rules you built your life on have stopped answering. Rohr calls it necessary suffering, and he is careful about the word. Not every fall is a door. But every door in the second half of life, by his telling, was a fall first, and the people who refuse to fall do not stay young; they stay in the first half, defending a container, long after it has done its job. He gives the whole arc three words: order, disorder, reorder. You cannot skip the middle one."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. This month is called Letting Go, and eleven days in you have set down a story, a grudge, a grip, an inheritance, a defense and, yesterday, the past itself. Today it is something you built on purpose and are proud of: the rule, the role, the title, the win that made you who you are, and that you have been quietly protecting ever since. It is the hardest thing to release because it worked. Rohr's whole point is that it was supposed to work, and that holding onto it past its season is what turns a good first half into a small second one. Letting it fall is not losing it. The container stays; you stop guarding it, and your hands are free for what comes next. Anyone who has worked in an estate and elder law firm has sat across from people in the second half of life every day of the week, and the ones at peace are never the ones who kept the most. They are the ones who decided, somewhere, that the scoreboard was done. Vault Human coaches, doesn't treat: if the fall you are in has become weeks you cannot get up from, the door is a therapist, and it is the first one. If you want more of the man, the center gives his daily reflection away by email; start there."
+   }
+  ],
+  "n": 333,
+  "date": "December 23, 2026",
+  "iso": "2026-12-23",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
