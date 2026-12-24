@@ -10920,5 +10920,57 @@ export const letters=[
   "iso": "2026-12-23",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "wake-up-once",
+  "title": "Wake up once",
+  "dek": "\"Man is asleep.\" That was the whole diagnosis, and the man who gave it spent forty years refusing to soften it.",
+  "day": 223,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Man is asleep.\" That was the whole diagnosis, and the man who gave it spent forty years refusing to soften it. George Ivanovich Gurdjieff was born in Alexandropol, in what is now Armenia, to a Greek father and an Armenian mother, in a year nobody can agree on; his own papers say 1866, 1872 and 1877 at different times, and he seems to have enjoyed that. He claimed to have spent his twenties and thirties traveling through Central Asia, Egypt and Tibet in search of old teachings, and almost none of it can be checked. What can be checked begins in Moscow and St. Petersburg around 1912, where he started teaching small groups, and in 1922, when he opened a school in an old priory outside Fontainebleau, south of Paris. He called his teaching the Fourth Way, because, as he told it, the monk works on his feelings, the yogi on his mind and the fakir on his body, each by leaving the world, and his students would work on all three without leaving it. He died near Paris in October 1949, the same year the notes of those early talks kept by his best-known pupil, the Russian writer P. D. Ouspensky, were published as a book, two years after Ouspensky himself had died."
+   },
+   {
+    "k": "",
+    "t": "The teaching is harder than the man, and the man was hard. His students dug ditches, built a dance hall with their hands, learned sacred movements of his own devising, and were stopped in the middle of a task by a single word to notice, right then, that they had not been there for the last ten minutes. He called the problem mechanical man: we do not do things, things happen to us, and the rest is story we tell afterward. He called the practice self-remembering. Not thinking about yourself; that we do all day. Remembering that you are here, in this body, having this conversation, while it is still happening. People who have tried it for an afternoon report the same thing: you can hold it for a few seconds, and then you are gone again, and the going is so quiet you only notice it on the way back."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours, and we leave the rest of his system where it is. This month is called Letting Go, and twelve days in you have set down a story, a grudge, a grip, an inheritance, a defense, the past and a thing you built. Today you set down the one you have never caught in the act: the habit that runs you while you are not home. The sharp word to the person who did not deserve it. The phone picked up in the middle of someone's sentence. The second plate. Gurdjieff's uncomfortable gift is that you cannot release what you were not awake for, and that waking up is a thing you do once, on purpose, for a few seconds, and then again. Not a new you. The same you, present for one more moment than yesterday. Anyone who has spent a decade in restaurants knows the cook who has made the same plate a thousand times and is nowhere near the stove, and the one who tastes every pan; the food tells you which. Vault Human coaches, doesn't treat: if what runs you in those absent minutes is a drink, a drug or a rage you fear, the door is a therapist or an addiction counselor, and it is the first one. There are still groups that study his work, quietly, in most large cities; the practice itself needs no group, no fee and no book."
+   }
+  ],
+  "n": 334,
+  "date": "December 24, 2026",
+  "iso": "2026-12-24",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "lengthen-the-gap",
+  "title": "Lengthen the gap",
+  "dek": "Two days ago the body letter promised a kidney doctor in Toronto.",
+  "day": 223,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter promised a kidney doctor in Toronto. His name is Jason Fung, he trained in Toronto and Los Angeles, and he spent years watching the same thing happen in his clinic: patients with type 2 diabetes came in, were given insulin, gained weight, and needed more insulin. He came to believe the field had the disease backward. In his telling, type 2 diabetes is not first a problem of too much sugar but of too much insulin, the hormone that tells the body to store, kept high for so long that the body stops hearing it. If that is right, then the fix is not a drug that adds more insulin but anything that lets the level fall for a stretch, and nothing lowers it like not eating. In 2016 he put the argument in a book, The Obesity Code, and it sold widely; with a colleague, he began running a program that put people with type 2 diabetes on fasts of sixteen to thirty-six hours, several times a week, under supervision."
+   },
+   {
+    "k": "",
+    "t": "Now the honest part, said plainly. The evidence that this reverses diabetes is thin. The paper most people cite is from 2018 and describes three patients, all of whom came off insulin, which is remarkable for three people and proof of nothing about the fourth. Since then there have been small trials of similar fasting plans, some with encouraging numbers and some with none better than ordinary calorie cutting, and no large, long trial has settled it. The idea underneath him is older than he is: insulin resistance was named in 1988 by a Stanford physician, Gerald Reaven, and the body letter will meet him in the new year. What is not in dispute is simpler: when you stop eating for a while, insulin falls; and a person whose insulin runs high all day has something to gain from letting it fall."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and the chamber's rule does the work. Thirty-six hours is intensity, and for most of you it is also a dare, and this month does not take dares. Rhythm is the gap you already have every night, lengthened a little and kept. The twelve-hour kitchen you closed ten days ago is the floor; today you push one wall of it out an hour, and hold it, and the hormone falls a little further every night you do. Vault Human coaches, doesn't treat: the door is a physician, and this one is not a formality. If you take insulin or a sulfonylurea, a fast that is harmless for your neighbor can drop your sugar to the floor, and you do not lengthen anything without the person who writes the prescription in the room. The same goes if you are pregnant or nursing, under eighteen, underweight, or if eating by rules has ever gone badly for you. For everyone else, this is the fast you can keep."
+   }
+  ],
+  "n": 335,
+  "date": "December 24, 2026",
+  "iso": "2026-12-24",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
