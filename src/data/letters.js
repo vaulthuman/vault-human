@@ -10972,5 +10972,31 @@ export const letters=[
   "iso": "2026-12-24",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "look-at-yourself",
+  "title": "Look at yourself",
+  "dek": "Over the entrance of the temple of Apollo at Delphi, two words were cut into the stone: know yourself.",
+  "day": 224,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Over the entrance of the temple of Apollo at Delphi, two words were cut into the stone: know yourself. We have it from Pausanias, a Greek traveler who walked the forecourt in the second century and wrote down what stood there; the carving itself is long gone, and when it was first made nobody can say with confidence. The Greeks who told the story put it around 600 BCE and credited the Seven Sages, men like Solon of Athens and Thales of Miletus, though which sage said which line was argued even then, and by the time Plato wrote about the sayings in the fourth century BCE they were already old. Beside it stood a second: nothing too much. A third, by some accounts, warned against standing surety for another man's debt, which tells you the place was practical as well as holy. They were part of a set of about a hundred and fifty short maxims, and in 1966 a copy of that set turned up carved in stone in the ruins of a Greek city in what is now northern Afghanistan, a long way east of Persia, which tells you how far people carried them."
+   },
+   {
+    "k": "",
+    "t": "The first readers may not have heard what we hear. Scholars have long argued that at Delphi the line meant know your place: you are mortal, you are not a god, do not ask the oracle for more than a mortal gets. It was Socrates who turned it inward and made it the longest project a person can take on. In Plato's Phaedrus he says he has no time for the clever puzzles of the day because he does not yet know himself, as the inscription asks, and it would be absurd to study anything else first. In 399 BCE, at seventy, on trial in Athens for impiety and corrupting the young, with the vote against him already counted, he told the jury he would not stop asking questions even to save his life, because the unexamined life is not worth living for a human being. They sentenced him to death, and he drank the hemlock, and Plato, who was in the room, spent the rest of his life writing it down."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. This month is called Letting Go, and thirteen days in, the thing to set down is the picture of yourself you have been carrying, the flattering one or the hard one; it hardly matters which, because both were painted a long time ago by someone who is no longer in the room, and often that someone was you at nineteen. You cannot release what you refuse to look at, and most of us refuse to look at ourselves for the plain reason that we believe we already have. It is Christmas morning, and if you are spending it in a house full of people who knew you at twelve, you will feel it: they hand you back the old version, and you put it on because it fits. Knowing yourself, deployed our way, is not a long stare into a mirror. It is the willingness to be told. I have taken the tests, the Culture Index, the Birkman, the Working Genius, and each handed me a sentence worth keeping; none of them could tell me who I am at the end of a Saturday dinner rush, and a decade in restaurants did, mostly by way of other people. The door here is a plain one: if what you find when you look is heavier than you can carry alone, the person to carry it with is a therapist, and Vault Human coaches, doesn't treat. For everyone else, the practice is one question and a closed mouth."
+   }
+  ],
+  "n": 336,
+  "date": "December 25, 2026",
+  "iso": "2026-12-25",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
