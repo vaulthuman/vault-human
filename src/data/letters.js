@@ -10998,5 +10998,57 @@ export const letters=[
   "iso": "2026-12-25",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "make-allowances",
+  "title": "Make allowances",
+  "dek": "\"One swallow does not make a summer, nor does one day.\"",
+  "day": 225,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"One swallow does not make a summer, nor does one day.\" The man who wrote that was born in 384 BCE in Stagira, on the northern coast of Greece, the son of a physician to the Macedonian king. At about seventeen he was sent to Athens and walked into Plato's Academy, and stayed almost twenty years, until Plato died. He left, married, spent a stretch on Lesbos cutting open sea creatures to see how they were made, and around 343 BCE was called north to tutor a thirteen-year-old named Alexander. Back in Athens he opened the Lyceum, and the story the ancients told is that he taught while walking, so that his followers were called the walkers. When Alexander died in 323 and Athens turned on everything Macedonian, Aristotle was charged with impiety, the charge that had killed Socrates, and he left the city; he died the next year on Euboea, around sixty-two. The book we have from him on how to live, the Nicomachean Ethics, is ten books of lecture notes, probably put in order by his son Nicomachus; most scholars place it in the last dozen years of his life, a few earlier. It was never meant to be read quietly. It was meant to be argued with, on foot."
+   },
+   {
+    "k": "",
+    "t": "What he says in it is plainer than its reputation. Everything we do, he says, we do for the sake of something, and the one thing we want for its own sake is to live well and do well, a life that goes well as a whole, not a feeling that comes and goes on a Tuesday. And you do not get that life by knowing what is good. You get it the way a builder gets good at building and a harp player at the harp: by doing the thing, badly and then less badly, until it is yours. We become just by doing just acts, he writes, brave by doing brave ones, and the word he uses for character is a half-step from the word for habit, and he says so. The line everyone quotes, that we are what we repeatedly do, is not his; an American writer summarized him that way in 1926, and it has been on posters ever since. His own words are better because they are humbler. Each virtue, he says, sits between too much and too little, and the middle is not the same for you as for me. To be angry is easy, and anyone can do it; to be angry at the right person, to the right degree, at the right time, for the right reason and in the right way is not easy, and is not for everyone."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours, and it belongs in this month because of the sentence that follows that one. The person who has anger in its right measure, he says, is not out for revenge; he is inclined, rather, to make allowances. Fourteen days into a month called Letting Go, that is the thing to set down: the extra. Most of us are not angry at the wrong people. We are angry at the right people past what they earned, and we have gone on charging them interest for years, and we have told ourselves the feeling is justice when it is only a habit, repeated until it became our character. A decade in restaurants taught me the mean before I had a word for it. Under-salted is a mistake and over-salted is a ruin, and the right amount was never on the recipe card; it lived in the hand, after a thousand plates, and the cooks who had it were the ones who tasted. Forgiving, deployed our way, is not a feeling you wait for. It is a plate you salt a little less tomorrow, and the day after, until the hand knows. If your anger leaves marks, people who flinch when you come in, the door is a therapist, and Vault Human coaches, doesn't treat. For everyone else, no door is needed; the book is on every library shelf, and you do not need it today. You need one grudge and the right measure."
+   }
+  ],
+  "n": 337,
+  "date": "December 26, 2026",
+  "iso": "2026-12-26",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "shrink-the-dinner",
+  "title": "Shrink the dinner",
+  "dek": "Two days ago the body letter promised a Spanish researcher.",
+  "day": 225,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter promised a Spanish researcher. Her name is Marta Garaulet, she works at the University of Murcia, and in 2013 she published a study that put a number on something grandmothers had been saying for a century. Four hundred and twenty overweight adults went through the same twenty-week weight-loss program, a Mediterranean diet with the main meal at midday, which is how Spain still eats. She split them by one thing only: whether they ate that lunch before three in the afternoon or after. The late group ate about the same, slept about the same, and lost less weight, and the gap did not close. Nothing about the food was different. The clock was."
+   },
+   {
+    "k": "",
+    "t": "The idea is older than she is. Franz Halberg, a Romanian-born physician who spent his career at the University of Minnesota, gave us the word circadian in 1959 and spent the next fifty years showing that almost nothing in the body runs flat across the day. In the 1970s his group fed a handful of volunteers one meal a day, the same meal, for a week as breakfast and a week as dinner, and the scale moved differently: the same calories, eaten in the morning, left less of themselves behind. It was small, short and loose by today's standards, and it took forty years for anyone to test it properly. In 2013 an Israeli team split ninety-three women onto the same fourteen hundred calories, half with the big meal at breakfast and half at dinner, and after twelve weeks the breakfast group had lost well over twice the weight, with better blood sugar and triglycerides to go with it. Here is the honest part. In 2022 a small, careful Scottish study ran the same comparison more tightly, and the scale did not care: both groups lost the same. What differed was hunger. The people who ate big in the morning were less hungry all day. Whichever way the weight question finally settles, the body plainly handles the same plate differently at eight in the morning and at eight at night; blood sugar climbs higher on the evening version, in nearly every study that has looked. The word for all this, chrononutrition, was coined by a French doctor in 1986 who sold a diet under it. We are not doing that."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and the chamber's rule holds it to a size you can keep. This is the seventh key of the Rhythm month, and every one of them has been the same shape: not a harder thing, a repeated one. Twelve days ago you closed the kitchen; two nights ago you pushed one wall of it out an hour. Today you move the weight of the day inside the window. Anyone who has spent a decade in restaurants knows the shape of the wrong day, a standing bite at four-thirty and the real meal at eleven, and knows what it did to the people who ate that way for twenty years. Breakfast real. Lunch the largest meal. Dinner the smallest and the earliest, and done. Vault Human coaches, doesn't treat: the door is a physician if you take insulin or any medicine timed to meals, because moving the big meal moves the dose, and if you work nights, your morning is when you wake, and this needs a doctor who knows that. For everyone else, the rhythm is the whole prescription."
+   }
+  ],
+  "n": 338,
+  "date": "December 26, 2026",
+  "iso": "2026-12-26",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
