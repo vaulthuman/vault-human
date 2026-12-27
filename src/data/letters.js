@@ -11050,5 +11050,31 @@ export const letters=[
   "iso": "2026-12-26",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "follow-the-ache",
+  "title": "Follow the ache",
+  "dek": "Listen to the reed, he begins, and the story it tells: ever since they cut me from the reed bed, my crying has made men and women weep.",
+  "day": 226,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Listen to the reed, he begins, and the story it tells: ever since they cut me from the reed bed, my crying has made men and women weep. That is the first line of the Masnavi, put into plain English, and the man who spoke it was born in 1207 on the far eastern edge of the Persian world, in Balkh, in what is now Afghanistan, or in Wakhsh, in what is now Tajikistan; the old biographies say the first and many scholars now lean to the second, and nobody can settle it. His name was Jalal al-Din Muhammad. His father was a preacher and a scholar, and when the boy was still small the family went west, a long walk through Persia, Baghdad, Mecca and Damascus, a few years ahead of the Mongol armies that would burn the city they left. They stopped at last in Konya, in Anatolia, the land the Muslims still called Rum because it had been Roman, and that is why we call him Rumi: the one from Rum. He was a foreigner there all his life. When his father died in 1231 the son took over his pulpit, and for the next thirteen years he was, more or less, what his father had been: a jurist, a teacher, a serious and respected man with students at his feet."
+   },
+   {
+    "k": "",
+    "t": "Then, in the autumn of 1244, a wandering dervish in his sixties walked into Konya. His name was Shams of Tabriz, and the name Shams means sun. What passed between them in the months that followed, the sources tell a dozen contradictory ways, and all agree on the result: the jurist stopped lecturing and started singing. His students resented it. Shams left once, and Rumi sent his own son to Damascus to bring him back; then, in 1247 or 1248, Shams vanished for good. The story Konya told afterward, and still tells, is that he was murdered that night, and that people close to Rumi, perhaps his own younger son, were in it. No one has ever proved it. Rumi went to Damascus twice to look for him, and his elder son wrote down what he said when he came back the second time: he had stopped searching, because he had found Shams in himself. Then the poems came, tens of thousands of lines of them, and when they were gathered into a book he did not put his own name on it. He named it for the friend."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Fifteen days into a month called Letting Go, Rumi shows what the letting go is for: he lost the person he loved most, never got an answer, never got a body to bury, and did not close over the wound or go hunting for someone to blame. He let it sing. The reed, he says, sings because it was cut; the ache in it is not a flaw in the music, it is the music, and everyone who hears it hears their own distance from wherever they came from. The order his son founded after him turns to that music still, the dervishes spinning with the right palm up to receive and the left palm down to give it away, and when Rumi died in Konya on the seventeenth of December 1273, the chroniclers say the Christians and Jews of the city walked in the funeral beside the Muslims, and his followers named the night of his death the wedding night, and keep it that way: not the night he was lost, the night he got home. Longing, deployed our way, is not a problem to solve before you can be free. It is the compass. The thing you still ache for tells you, more honestly than any plan, which way home is, and the only mistake is to pretend you do not feel it. In an estate and elder law practice, grief comes in the door most weeks, and the people who do best are never the ones who have stopped missing someone; they are the ones who have stopped apologizing for it. If the missing has gone heavy and flat and has not lifted in months, the door is a grief counselor or a therapist, and Vault Human coaches, doesn't treat. For everyone else, the practice today is to let the reed say its line out loud."
+   }
+  ],
+  "n": 339,
+  "date": "December 27, 2026",
+  "iso": "2026-12-27",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
