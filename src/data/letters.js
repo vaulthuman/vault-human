@@ -11076,5 +11076,65 @@ export const letters=[
   "iso": "2026-12-27",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "let-them-be-right",
+  "title": "Let them be right",
+  "dek": "\"Sisters and brothers of America.\" Five words, and the hall stood up.",
+  "day": 227,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Sisters and brothers of America.\" Five words, and the hall stood up. It was the afternoon of the eleventh of September, 1893, in the new Art Institute on Michigan Avenue in Chicago, where a World's Parliament of Religions had opened that morning as part of the great fair the city was throwing for the four hundredth anniversary of Columbus. Something like seven thousand people were in the seats, the accounts say. The man at the lectern was thirty years old, wore an orange robe and a turban, had never addressed a crowd like it, and had asked the chairman to pass over him most of the day because he was afraid. The people who were there said that when he finally stood and spoke those five words, the applause ran two full minutes before he could get to the sixth."
+   },
+   {
+    "k": "",
+    "t": "His name had been Narendranath Datta. He was born in Calcutta in 1863, the son of a lawyer, a quick and argumentative young man who read the English philosophers and doubted everything, until in 1881 he met a temple priest named Ramakrishna up the river, a man with almost no schooling who, the young man came to believe, had seen what the books only talked about. His father died in 1884 and left the family poor; Ramakrishna died in 1886. He took a monk's vows and the name Vivekananda, and for about five years he walked India end to end with a staff and a bowl, and saw the country's hunger up close. Friends raised his fare. He sailed from Bombay at the end of May 1893 and reached Chicago to find the Parliament still six weeks off, that he had no credentials, and that his money was going. A Harvard professor who met him in Boston wrote him a letter of introduction; the professor's line, as the swami wrote home, was that asking him for credentials was like asking the sun for its right to shine. Back in Chicago he lost the address, spent a night in an empty boxcar in the rail yards, and sat down worn out on a street the next morning, where a woman across the way saw him, fed him, and walked him to the committee. That is the story as he told it, and nobody has improved on it."
+   },
+   {
+    "k": "",
+    "t": "What he said that afternoon was not what the room expected. He did not come to win anyone. He said he was proud to belong to a tradition that had taught the world both tolerance and acceptance, and he quoted a hymn he had learned as a boy: as the different streams, rising in different places, all mingle their water in the sea, so the different paths people take, crooked or straight, all come to the same place. He ended on the bell that had rung that morning to open the Parliament, with the hope that it was the death knell of fanaticism, of persecution by the sword or by the pen, and of every uncharitable feeling between people on their way to the same end. He stayed four years in America and England, lecturing; a set of New York talks became a small book called Raja Yoga, in 1896, which is where most Americans first met the word yoga. He went home in 1897 to crowds, founded the mission that still carries his teacher's name, and died beside the Ganges in July 1902, at thirty-nine."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Sixteen days into a month called Letting Go, he shows the one most of us never set down. He was the only man on that stage who did not say, one way or another, \"mine is true and the rest are mistakes,\" and he was the one the room remembered. Not because he believed nothing; he believed with his whole life. He had let go of needing the others to be wrong. A decade in restaurants teaches this before you have words for it: every table in the room ordered differently, and every one of them was right, and a kitchen that needed the whole dining room to want the same plate would be out of business by Friday. Being right is the most expensive thing most of us own. It costs the marriage, the brother, the friend who voted the other way, and it pays nothing back. Forgiving, deployed our way, means letting the other person be right in their own way, out loud, without a footnote, and finding that you are still standing. The societies he founded still meet in most large American cities, the talks cost nothing and nobody will ask you to join; the practice itself needs no room at all."
+   }
+  ],
+  "n": 340,
+  "date": "December 28, 2026",
+  "iso": "2026-12-28",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "move-most-days",
+  "title": "Move most days",
+  "dek": "Two days ago the body letter promised an Air Force doctor. His name is Kenneth Cooper, he was born in Oklahoma City in 1931, and by his own telling it started on a lake.",
+  "day": 227,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter promised an Air Force doctor. His name is Kenneth Cooper, he was born in Oklahoma City in 1931, and by his own telling it started on a lake. He was twenty-nine, a military physician, some forty pounds over his college weight, and after one run on water skis his heart was pounding and skipping so hard that he thought he was having a heart attack. He was not. He was out of shape, and it frightened him into running, and within two years he had lost the weight and run the Boston Marathon."
+   },
+   {
+    "k": "",
+    "t": "Then the Air Force put him to work on the question for everyone else. As a flight surgeon in San Antonio, with a master's in public health from Harvard, he needed a way to measure the fitness of thousands of airmen without a laboratory. The laboratory measure was how much oxygen a body can use flat out, which takes a treadmill, a mask and most of an hour. He put a hundred and fifteen men through the treadmill, then sent them to a track to run as far as they could in twelve minutes, and the two numbers lined up so closely that the track could stand in for the lab. He published that in January 1968, and the same year put the whole program in a book for the public called Aerobics. The adjective had been around for a century, for the microbes that need air to live; he made it a noun for exercise, and it stuck. He gave every kind of sustained movement a point value, a mile in eight minutes was worth five by his first table, and asked for thirty points a week, which works out to about half an hour of real effort most days. The book and its sequels sold in the millions; in Brazil, they say, jogging is still called cooper. He left the Air Force in 1970, opened a clinic and a research institute in Dallas, and began following ordinary people for decades; what that work found, the body letter will come back to in a week or so."
+   },
+   {
+    "k": "",
+    "t": "Now the honest part. That half an hour most days lowers your odds of dying early is about as solid as anything in this chain; fifty years of studies say so from every angle. The point tables are his, and rough at the edges; nobody has shown that five points of swimming equal five points of cycling, and nobody needs to. The twelve-minute test is a fair test and a hard one. A mile and a half in twelve minutes put a young man in his good column, and for a fifty-year-old who has not run since school it is a poor idea on a cold morning; his own first book sent anyone past thirty to a doctor before the first run, and so do we. Vault Human coaches, doesn't treat: the door is a physician, and here it is the front door. If you are over forty and have not exercised in years, if you have chest pain or a heart condition, blood pressure medicine or diabetes, see your doctor before you push the pace and ask whether you should have a stress test first. Past that door, the real one is plainer than a clinic: a flat mile near home, a track behind a school, or a walking or running group that meets at a fixed hour, because the hour is what you will keep."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours, and the chamber's rule does what it has done all month. This is the eighth key of Rhythm, and the first where the letter stands up; seven keys on when you eat, and now one on when you move. Not the test. This month does not take dares. The thing Cooper got right in 1968 was not the number on the track but the words most days, and a decade in restaurants is a decade on your feet; nobody on a line needs a treadmill to know who is winded by nine o'clock, and nobody on a line got fit in one hard day. Half an hour. Breathing harder than a walk to the mailbox, still able to get a sentence out. Most days, repeated, for years."
+   }
+  ],
+  "n": 341,
+  "date": "December 28, 2026",
+  "iso": "2026-12-28",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
