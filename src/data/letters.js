@@ -11170,5 +11170,69 @@ export const letters=[
   "iso": "2026-12-29",
   "month": "December 2026",
   "chamber": 8
+ },
+ {
+  "slug": "keep-your-kindness",
+  "title": "Keep your kindness",
+  "dek": "\"If scientific analysis were conclusively to demonstrate certain claims in Buddhism to be false, then we must accept the findings of science and abandon those claims.\"",
+  "day": 229,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"If scientific analysis were conclusively to demonstrate certain claims in Buddhism to be false, then we must accept the findings of science and abandon those claims.\" The man who wrote that, in 2005, is the head of one of the world's old religions, and he meant it. He has been saying some version of it for forty years to anyone with a brain scanner who would listen, and quite a few have."
+   },
+   {
+    "k": "",
+    "t": "He was born in July 1935 to a farming family in a village in the far northeast of Tibet. At two he was found, by a search party following the old signs, and named the fourteenth Dalai Lama; at four he was enthroned in Lhasa; at fifteen, in November 1950, with a Chinese army already across the eastern border, he was handed the government of his country. He was a boy who took watches apart to see how they worked, and a film projector, and he has said more than once that if the search party had passed his house he would have been an engineer. In March 1959, after an uprising in Lhasa, he crossed the mountains to India with a small party, and tens of thousands followed; he has lived in the hill town of Dharamsala ever since. He was given the Nobel Peace Prize in 1989. In 2011 he handed his political authority to an elected leader and kept only the teaching."
+   },
+   {
+    "k": "",
+    "t": "The science began in October 1987, when a Chilean neuroscientist, Francisco Varela, and an American lawyer turned businessman, Adam Engle, brought a handful of researchers to Dharamsala for a week of talk across a table. The meetings became an institute called Mind &amp; Life and have never stopped. In 1992, as the Wisconsin brain scientist Richard Davidson tells it, he put a question to his guest: you have spent your careers studying anxiety and depression; why not turn the same instruments on kindness? Davidson did. Monks with decades of practice went into the scanners; the papers began coming out in 2004; and in November 2005 the Society for Neuroscience asked him to open its annual meeting in Washington, where some fourteen thousand scientists came to hear him and more than five hundred had signed a petition saying a religious leader had no business on that stage. He told them that if they ever found a way to cut jealousy and hatred out of a brain, he would be first in line. In 2008 he put his own money into a compassion research center at Stanford; its course, and a sister program at Emory, now teach compassion in weekly classes to people of any faith or none. He calls the whole idea secular ethics, and his shortest version of it is older than any of the studies: my religion is kindness."
+   },
+   {
+    "k": "",
+    "t": "The honest part comes with the rest. In 2023 a video from a public event in Dharamsala showed him kissing a boy and asking him, in a joke that landed badly around the world, to suck his tongue; his office apologized and said he regretted it. The studies on compassion training are real and mostly small, and what eight weeks of classes does for the rest of us is measurable and modest. At ninety-one he was still teaching this month, in the south of India."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Eighteen days into a month called Letting Go, he shows what forgiving is for. He tells of a monk he knew in Lhasa who was held by the Chinese for eighteen years and came out to India in the 1980s. He asked the old man whether he had ever been in danger. A few times, the monk said: in danger of losing his compassion for the men who held him. That is the whole teaching, and it needs no scanner. Forgiving is not about them. It is about not letting what they did take the one thing that was yours all along. In an estate and elder law practice you meet people who have carried a hurt for forty years, and the person who caused it is usually dead; the grudge outlived its target. A decade in restaurants puts you next to the cook who is kind on the line after the worst night, and the one who is not, and the difference was never the night. Deployed our way: keep your kindness, out loud, toward the one who least earned it, and let the rest go. If what was done to you is heavy, Vault Human coaches, doesn't treat; the door is a therapist. The compassion courses run in person and online, cost little or nothing, and nobody will ask what you believe."
+   }
+  ],
+  "n": 343,
+  "date": "December 30, 2026",
+  "iso": "2026-12-30",
+  "month": "December 2026",
+  "chamber": 8
+ },
+ {
+  "slug": "run-slow",
+  "title": "Run slow",
+  "dek": "Two days ago the body letter promised New Zealand.",
+  "day": 229,
+  "vault": "body",
+  "body": [
+   {
+    "k": "lead",
+    "t": "Two days ago the body letter promised New Zealand. The coach is Arthur Lydiard, born in Auckland on the sixth of July, 1917, who left school young to help feed his family and spent twenty-four years in a shoe factory. At twenty-seven, by his own telling, an older clubmate took him on a five-mile jog and it nearly killed him; he had thought he was a fit man, and he was not. So he made himself the experiment. He ran more than any sensible person, up to two hundred and fifty miles a week at one point, and worked out that the thing that built a runner was not the hard day but the long easy one: a hundred miles a week at a pace he could talk at, for months before any speed work at all. He coached the young men around him with it. On the second of September, 1960, in Rome, two of them, Murray Halberg and Peter Snell, won Olympic gold within an hour of each other, in the 5,000 metres and the 800, and a third, Barry Magee, took bronze in the marathon the next week. The world's coaches came to see what the shoemaker knew."
+   },
+   {
+    "k": "",
+    "t": "What he did next matters more to you than the medals. Around 1961, as the story is told in Auckland, a doctor began sending him men who had had heart attacks, and Lydiard did with them what he had done with himself: he took them out slowly, for a long time, and he kept them coming back. In 1962 a club grew out of it, the Auckland Joggers' Club, hundreds of men and women of every age running together in a park on Sunday mornings, the first club anywhere for people who ran for no reason but their own lives. A sportswriter suggested the word jogging, and it stuck. That summer an American track coach from the University of Oregon, Bill Bowerman, came through with his team, fifty-one years old and, by the story he told for the rest of his life, got run into the ground on a Sunday jog by a man in his seventies. He went home to Eugene in early 1963 and announced a jogging class on the school's practice field; within a month the crowd had to be split into groups by age and condition. In 1966 he and a Eugene heart doctor, Waldo Harris, put the program in a pamphlet, and in 1967 a small book, Jogging, that is said to have sold more than a million copies and put the word in every American mouth. Lydiard took his method to Mexico, to Finland, where it helped bring a country's running back, and beyond; he was still lecturing when he died in Texas in December 2004, at eighty-seven."
+   },
+   {
+    "k": "",
+    "t": "Now the honest part. Lydiard's numbers were for champions. A hundred miles a week is nobody's prescription here, and he never said it was; what he said to the heart patients was slower, longer, and come back Sunday. That advice has held up as well as anything in the chain: running even a little, at a slow pace, a few times a week, goes with a markedly lower chance of dying early in study after study, and the fear that it ruins knees has not survived the research, which keeps finding recreational runners with less knee arthritis than people who sit. The real risk is the first six months, when new runners get hurt at a high rate, almost always from doing too much too soon. Vault Human coaches, doesn't treat: Monday's door stands, a physician first if you are over forty and have not exercised in years, or have a heart condition, chest pain or blood pressure medicine. Past it, the door is the one Lydiard built: a group that runs slow together at a fixed hour. His club still meets in Auckland; most American towns have one that starts from a running shop or a park on Saturday morning, and the free Saturday five-kilometer runs that spread here from England are the same idea with a stopwatch."
+   },
+   {
+    "k": "",
+    "t": "Here the key becomes ours. Ninth key of Rhythm, and the second on your feet. Two days ago the letter asked for thirty minutes most days at a pace where talking takes effort. Today it asks you to slow down. Nearly everyone who starts runs too fast, because a slow run looks silly; Lydiard's gift to the world was the news that it is the other way around. Train, don't strain, he said. A decade in restaurants teaches it another way: the cook who sprints the first hour is the one who falls apart at eight o'clock, and the one who sets a pace he can hold is still there at close. Easy, long, repeated. The speed takes care of itself, and so, in time, does the heart."
+   }
+  ],
+  "n": 344,
+  "date": "December 30, 2026",
+  "iso": "2026-12-30",
+  "month": "December 2026",
+  "chamber": 7
  }
 ];
