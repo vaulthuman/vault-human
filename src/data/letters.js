@@ -11234,5 +11234,39 @@ export const letters=[
   "iso": "2026-12-30",
   "month": "December 2026",
   "chamber": 7
+ },
+ {
+  "slug": "close-the-year",
+  "title": "Close the year",
+  "dek": "\"Responsibility simply means your ability to respond.\"",
+  "day": 230,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"Responsibility simply means your ability to respond.\" The man who wrote that line, in a 2016 book that became a New York Times bestseller, has spent more than thirty years telling crowds that most people have never taken the ability seriously: that we live inside a body and a mind we were handed at birth and never learned to run, and then wonder why the ride is rough."
+   },
+   {
+    "k": "",
+    "t": "He was born Jaggi Vasudev in September 1957 in Mysore, in the south of India, the son of an eye doctor. He was not a devout child; he disappeared into the forest for days and came home with snakes. He took a degree in English literature at the University of Mysore and went into business: a poultry farm, then brickworks, then construction. Then, on the twenty-third of September, 1982, at twenty-five, he rode his motorcycle up Chamundi Hill above the city, sat down on a rock, and something happened that he has spent four decades declining to explain. He says the line between himself and everything around him went away, that what felt like ten minutes was four and a half hours, and that he came down with his shirt wet from crying. Within a year, by his telling, he had handed the businesses to a friend and was riding around the state teaching yoga for no fee."
+   },
+   {
+    "k": "",
+    "t": "In 1992 he founded the Isha Foundation in Coimbatore, and in 1994 opened a center at the foot of the Velliangiri hills. The program at its heart he called Inner Engineering, a name chosen on purpose: no robes, nothing to take on a saint's word, a practice you can test. Its core is a twenty-one-minute daily sequence of breath and attention, and he has taught it to millions, in person and online, in village halls and at the United Nations. He planted trees; a campaign in Tamil Nadu set a world record for saplings in 2006, and in 2022, at sixty-four, he rode a motorcycle from London to southern India, some thirty thousand kilometers by the foundation's count, to get people talking about dying soil. In 2017 India gave him one of its highest civilian honors, and a hundred-and-twelve-foot steel face of Shiva went up at the center's gate. In March 2024, after weeks of headaches he had worked through, surgeons in Delhi found bleeding inside his skull and operated; he was back in front of crowds within weeks."
+   },
+   {
+    "k": "",
+    "t": "The honest part is a long one. In January 1997 his wife, Vijji, died at the center. He says she left her body by choice, in meditation, a thing yogis have claimed for centuries; her father went to the police saying he feared worse. The police looked and closed it, no charge was ever brought, and their daughter, six at the time, grew up to be a dancer who speaks of him warmly. In 2024 a retired professor told a high court in Chennai that his two grown daughters were being held at the center; about a hundred and fifty police officers went through the grounds, the daughters, both in their forties, told the judges they were there because they wanted to be, and India's Supreme Court closed the matter that October. The studies on his practice are small, several by physicians who do it themselves, mostly without a comparison group; they report less stress and more wellbeing. He is a showman. He is also, by every account, a man who has never stopped working."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Nineteen days into a month called Letting Go, and the last day of the year. Our thought on his teaching: the body and the mind are the only equipment you will ever own, nobody handed you the manual, and the year that ends tonight now exists in exactly one place, your memory, which means it is yours to hold or to set down. You cannot change one thing that happened in it. You can decide what it is still doing inside you tomorrow morning; that is the whole of your ability to respond. A decade in restaurants makes New Year's Eve the longest night of the year: at one in the morning the dining room looks like a lost battle, and at ten someone turns the lights on and resets every table anyway. The year does not care whether you forgave it. In an estate and elder law practice, January brings the people who spent the whole year meaning to. Deployed our way: close the year on purpose, out loud, before it closes on you. If what this year did to you is heavy, Vault Human coaches, doesn't treat; the door is a therapist. His foundation gives away a short guided practice online for nothing and asks no belief; the full program costs money, and nobody here will tell you to buy it."
+   }
+  ],
+  "n": 345,
+  "date": "December 31, 2026",
+  "iso": "2026-12-31",
+  "month": "December 2026",
+  "chamber": 8
  }
 ];
