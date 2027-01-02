@@ -11340,5 +11340,39 @@ export const letters=[
   "iso": "2027-01-01",
   "month": "January 2027",
   "chamber": 7
+ },
+ {
+  "slug": "join-the-dance",
+  "title": "Join the dance",
+  "dek": "\"The only way to make sense out of change is to plunge into it, move with it, and join the dance.\"",
+  "day": 232,
+  "vault": "mind",
+  "body": [
+   {
+    "k": "lead",
+    "t": "\"The only way to make sense out of change is to plunge into it, move with it, and join the dance.\" Alan Watts wrote that in 1951, in a short book called The Wisdom of Insecurity, in the year his own life had just come apart, and the sentence has outlived nearly everything else he said."
+   },
+   {
+    "k": "",
+    "t": "He was born in January 1915 in Chislehurst, on the edge of London, to a father who worked for a tire company and a mother who taught the daughters of missionaries home from Asia; the house was full of Chinese and Japanese things those families had carried back, and the boy fell for them before he could say why. At fifteen he joined the Buddhist Lodge in London; at twenty-one, in 1936, he published his first book on Zen. He sailed for America in 1938, and then did the thing nobody expected: he trained for the Episcopal priesthood, was ordained in 1945, and spent five years as a university chaplain in Illinois. In 1950 he left it all, the collar, the church and his first marriage, and the marriage ended largely by his own doing, which he admitted in print later rather than hide. He was thirty-six, out of a job, and writing. The book he wrote that year says in plain English what the East had been saying for a very long time: that the craving for security and the feeling of insecurity are one thing, not two; that \"to hold your breath is to lose your breath\"; and that a life spent clutching the rail is not safe, only stiff."
+   },
+   {
+    "k": "",
+    "t": "Then California. In 1951 he joined a small school of Asian studies in San Francisco; in 1953 he started giving talks on a listener-supported radio station in Berkeley, and they ran, week after week, for twenty years. The Way of Zen, in 1957, made him the man Americans asked about Buddhism; by 1959 he had a television series; by the 1960s he was living on an old ferryboat in Sausalito and in a cabin on Mount Tamalpais, filling halls, with a voice like a good cello and a laugh that arrived before the punch line. He wrote some twenty-five books. He called himself, with a grin, a philosophical entertainer, and meant it as a confession and a defense at once."
+   },
+   {
+    "k": "",
+    "t": "The honest part. Zen teachers in America said, more or less politely, that he had never done the sitting, and he mostly agreed; he disliked sitting still and said so. He drank, more every year, and did not stop; he died in his sleep on the mountain in November 1973, at fifty-eight. Three marriages, seven children, and a shelf of work that has never gone out of print and is heard by more people now than when he was alive, because his son kept the tapes and the internet found them. A man who taught letting go and could not let go of the bottle is not a reason to throw away what he saw. It is a reason to hear it with your eyes open."
+   },
+   {
+    "k": "",
+    "t": "Here is the key, ours. Twenty-one days into a month called Letting Go, and the second morning of a year. Our thought on his teaching: most of what you are holding on to, you are holding for safety, and it is the holding that is making you unsafe. You cannot grip water; you can only float in it. A decade in restaurants: the cook who tries to control a Saturday rush goes down first, knuckles white on the rail; the one who moves with the tickets, one at a time, is still standing at midnight and usually laughing. In an estate and elder law practice, the people most at peace are almost never the ones who planned for every contingency; they are the ones who did the sensible paperwork and then opened their hands. Deployed our way: stop bracing. Find the one thing you are gripping for safety this week and open the fingers, on purpose, while somebody watches. If the fear underneath is old and has teeth, Vault Human coaches, doesn't treat; the door is a therapist. And if his voice calls you, hundreds of his talks sit online for nothing, left there by his family; put one on while you wash the dishes. Nobody here is assigning a book."
+   }
+  ],
+  "n": 348,
+  "date": "January 2, 2027",
+  "iso": "2027-01-02",
+  "month": "January 2027",
+  "chamber": 8
  }
 ];
